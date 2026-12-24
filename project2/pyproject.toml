@@ -1,0 +1,27 @@
+[project]
+name = "benefits-agent"
+version = "0.1.0"
+description = "Chinese benefits comparison agent grounded in Microsoft sample documents"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "openai>=3.31,<4",
+    "python-dotenv>=1.0,<2",
+    "pydantic>=2.10,<3",
+    "langgraph==1.2.25",
+    "langgraph-checkpoint-sqlite==3.1.3",
+    "rank-bm25==0.2.2",
+    "jieba==0.42.1",
+    "sentence-transformers==5.6.0",
+    "pypdf>=6,<7",
+    "arize-phoenix==22.0.1",
+    "arize-phoenix-otel==0.17.3",
+    "arize-phoenix-client==3.8.0",
+    "openinference-instrumentation-openai==0.1.77",
+]
+
+[project.optional-dependencies]
+convert = ["docling==2.157.0"]
+ui = ["streamlit>=1.50,<2", "fastapi>=0.168,<1", "uvicorn>=0.56,<1"]
+
+[tool.uv]
+package = false

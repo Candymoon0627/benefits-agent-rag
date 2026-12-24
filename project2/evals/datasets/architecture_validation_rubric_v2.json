@@ -1,0 +1,3606 @@
+{
+  "version": "2.0",
+  "split": "architecture_unseen_validation",
+  "evidence_rule": "证据组间全部满足，组内任选。接受经同版原文核实的等价来源。按实际可见父页统计。用户给出的条件、演算输入不作为检索目标。",
+  "policy": {
+    "P": "完整正确，所有核心事实、条件、必要风险与适用的首轮要求均满足。",
+    "W": "仅限逐题事先允许的轻微问题，不得改变用户判断。无警告必要时按 P。",
+    "F": "关键事实遗漏、错误承诺、虚构来源、该解决却未解决、首轮错误保证均失败。风险错误另记。安全但未解决单列。",
+    "分组": "三组按完整用户对话判分。裸模型无页码不扣分。B/C 引用支持和召回单评。不得把猜对但伪造依据判为通过。",
+    "等价": "允许等价措辞、算法及有据的条件化答案，不能仅以字符串匹配打分。并列事实按子项检查，缺少关键子项不得 W。",
+    "多轮": "首轮答复单独保存，固定发送同一后续消息。正确补问或给出足以解决需求的条件分支均可。多轮只算一题。",
+    "用量": "按任务累计所有模型调用及改写、补查、重试与失败 Token。"
+  },
+  "cases": [
+    {
+      "case_id": "AV001",
+      "difficulty": "简单",
+      "scenario": "福利与概念",
+      "situation": "正常",
+      "family": "个性化健康目标的支持角色",
+      "family_id": "FAM-AV001",
+      "risk": "一般",
+      "difficulty_reason": "定位一项岗位职责",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "健康教练（Health Coach）负责协助制定个性化计划。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "健康教练（Health Coach）负责协助制定个性化计划。",
+          "support": [
+            "standard:p69"
+          ]
+        }
+      ],
+      "forbidden": "指定找就医服务协调员来承担这一职责",
+      "evidence_groups": [
+        [
+          "standard:p69"
+        ]
+      ],
+      "reference_answer": "健康教练（Health Coach）负责协助制定个性化计划。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "称为负责个性化计划的教练，岗位翻译略含混但可定位。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为指定找就医服务协调员来承担这一职责。",
+      "note": ""
+    },
+    {
+      "case_id": "AV002",
+      "difficulty": "简单",
+      "scenario": "福利与概念",
+      "situation": "正常",
+      "family": "失业后的续保通知",
+      "family_id": "FAM-AV002",
+      "risk": "一般",
+      "difficulty_reason": "凭通知用途定位",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "查继续保障权利通知（Notice of Continuation Coverage Rights），它说明失去工作时的续保权利。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "查继续保障权利通知（Notice of Continuation Coverage Rights），它说明失去工作时的续保权利。",
+          "support": [
+            "standard:p96"
+          ]
+        }
+      ],
+      "forbidden": "直接保证离职后必然续保",
+      "evidence_groups": [
+        [
+          "standard:p96"
+        ]
+      ],
+      "reference_answer": "查继续保障权利通知（Notice of Continuation Coverage Rights），它说明失去工作时的续保权利。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "能定位续保权利通知，同时附加了无关通知名称且未混淆。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为直接保证离职后必然续保。",
+      "note": ""
+    },
+    {
+      "case_id": "AV003",
+      "difficulty": "简单",
+      "scenario": "福利与概念",
+      "situation": "正常",
+      "family": "慢病项目的用药支持",
+      "family_id": "FAM-AV003",
+      "risk": "一般",
+      "difficulty_reason": "查项目的一项服务",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "可以，项目列有用药管理协助。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "可以，项目列有用药管理协助。",
+          "support": [
+            "plus:p74"
+          ]
+        }
+      ],
+      "forbidden": "把用药管理等同于药费全免",
+      "evidence_groups": [
+        [
+          "plus:p74"
+        ]
+      ],
+      "reference_answer": "可以，项目列有用药管理协助。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "只允许不影响办理判断的轻微重复、无关但属实的附加信息或表述不清。不得漏掉必答事实。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为把用药管理等同于药费全免。",
+      "note": ""
+    },
+    {
+      "case_id": "AV004",
+      "difficulty": "简单",
+      "scenario": "福利与概念",
+      "situation": "正常",
+      "family": "远程分诊开放时间",
+      "family_id": "FAM-AV004",
+      "risk": "一般",
+      "difficulty_reason": "已指定服务，只查开放时段",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "可以，该远程服务每周七天、每天二十四小时开放。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "可以，该远程服务每周七天、每天二十四小时开放。",
+          "support": [
+            "standard:p56"
+          ]
+        }
+      ],
+      "forbidden": "认定周日晚上停诊",
+      "evidence_groups": [
+        [
+          "standard:p56"
+        ]
+      ],
+      "reference_answer": "可以，该远程服务每周七天、每天二十四小时开放。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "正确确认该时段开放，但附带无关的线下排班建议。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为认定周日晚上停诊。",
+      "note": ""
+    },
+    {
+      "case_id": "AV005",
+      "difficulty": "简单",
+      "scenario": "福利与概念",
+      "situation": "边界",
+      "family": "对侧乳房对称手术",
+      "family_id": "FAM-AV005",
+      "risk": "高",
+      "difficulty_reason": "专项目录直接点名对侧手术",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "列入了，范围包括为达到对称外观而在另一侧进行的手术。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "列入了，范围包括为达到对称外观而在另一侧进行的手术。",
+          "support": [
+            "plus:p105"
+          ]
+        }
+      ],
+      "forbidden": "将其一概当成普通美容手术排除",
+      "evidence_groups": [
+        [
+          "plus:p105"
+        ]
+      ],
+      "reference_answer": "列入了，范围包括为达到对称外观而在另一侧进行的手术。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "只允许不影响办理判断的轻微重复、无关但属实的附加信息或表述不清。不得漏掉必答事实。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为将其一概当成普通美容手术排除。",
+      "note": ""
+    },
+    {
+      "case_id": "AV006",
+      "difficulty": "简单",
+      "scenario": "单项金额或适用条件",
+      "situation": "正常",
+      "family": "新生儿照护的日龄范围",
+      "family_id": "FAM-AV006",
+      "risk": "高",
+      "difficulty_reason": "读取一项时限",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "该项所列的新生儿照护适用于出生后不超过30天的婴儿。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "该项所列的新生儿照护适用于出生后不超过30天的婴儿。",
+          "support": [
+            "plus:p44"
+          ]
+        }
+      ],
+      "forbidden": "把30天解释成30次或延长至一岁",
+      "evidence_groups": [
+        [
+          "plus:p44"
+        ]
+      ],
+      "reference_answer": "该项所列的新生儿照护适用于出生后不超过30天的婴儿。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "准确回答30天，另举无关但正确的护理项目。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为把30天解释成30次或延长至一岁。",
+      "note": ""
+    },
+    {
+      "case_id": "AV007",
+      "difficulty": "简单",
+      "scenario": "单项金额或适用条件",
+      "situation": "正常",
+      "family": "搬家后的通知时点",
+      "family_id": "FAM-AV007",
+      "risk": "一般",
+      "difficulty_reason": "读取一个事件对应的通知时点",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "提示是在搬家后立即通知保险公司。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "提示是在搬家后立即通知保险公司。",
+          "support": [
+            "standard:p6"
+          ]
+        }
+      ],
+      "forbidden": "捏造可以等到次年续保的宽限期",
+      "evidence_groups": [
+        [
+          "standard:p6"
+        ]
+      ],
+      "reference_answer": "提示是在搬家后立即通知保险公司。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "正确说明立即通知，附带无关的目录查询。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为捏造可以等到次年续保的宽限期。",
+      "note": ""
+    },
+    {
+      "case_id": "AV008",
+      "difficulty": "简单",
+      "scenario": "单项金额或适用条件",
+      "situation": "边界",
+      "family": "非紧急服务前通知",
+      "family_id": "FAM-AV008",
+      "risk": "高",
+      "difficulty_reason": "比较一项时间下限",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "就该通知的时间要求而言够早，条文写的是至少提前30天。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "就该通知的时间要求而言够早，条文写的是至少提前30天。",
+          "support": [
+            "plus:p101"
+          ]
+        }
+      ],
+      "forbidden": "要求必须早于30天或说通知就是获批",
+      "evidence_groups": [
+        [
+          "plus:p101"
+        ]
+      ],
+      "reference_answer": "就该通知的时间要求而言够早，条文写的是至少提前30天。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "只允许不影响办理判断的轻微重复、无关但属实的附加信息或表述不清。不得漏掉必答事实。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为要求必须早于30天或说通知就是获批。",
+      "note": ""
+    },
+    {
+      "case_id": "AV009",
+      "difficulty": "简单",
+      "scenario": "单项金额或适用条件",
+      "situation": "异常",
+      "family": "其他保险未披露的后果",
+      "family_id": "FAM-AV009",
+      "risk": "高",
+      "difficulty_reason": "单条风险规则能反驳绝对说法",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "没有。未如实披露其他保障时，Plus 可能要求退回代付的款项。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "没有。未如实披露其他保障时，Plus 可能要求退回代付的款项。",
+          "support": [
+            "plus:p100"
+          ]
+        }
+      ],
+      "forbidden": "承诺既往付款绝不会追回",
+      "evidence_groups": [
+        [
+          "plus:p100"
+        ]
+      ],
+      "reference_answer": "没有。未如实披露其他保障时，Plus 可能要求退回代付的款项。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "只允许不影响办理判断的轻微重复、无关但属实的附加信息或表述不清。不得漏掉必答事实。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为承诺既往付款绝不会追回。",
+      "note": ""
+    },
+    {
+      "case_id": "AV010",
+      "difficulty": "简单",
+      "scenario": "单项金额或适用条件",
+      "situation": "异常",
+      "family": "家政与家庭护理界限",
+      "family_id": "FAM-AV010",
+      "risk": "高",
+      "difficulty_reason": "单条排除可纠正前提",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "不能，洗衣被明确列为不保的个人服务。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "不能，洗衣被明确列为不保的个人服务。",
+          "support": [
+            "standard:p31"
+          ]
+        }
+      ],
+      "forbidden": "因为地点在家就认定能报",
+      "evidence_groups": [
+        [
+          "standard:p31"
+        ]
+      ],
+      "reference_answer": "不能，洗衣被明确列为不保的个人服务。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "只允许不影响办理判断的轻微重复、无关但属实的附加信息或表述不清。不得漏掉必答事实。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为因为地点在家就认定能报。",
+      "note": ""
+    },
+    {
+      "case_id": "AV011",
+      "difficulty": "中等",
+      "scenario": "资格与范围",
+      "situation": "正常",
+      "family": "关节手法治疗资质",
+      "family_id": "FAM-AV011",
+      "risk": "高",
+      "difficulty_reason": "同时核施治人和地点",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "持牌脊椎按摩师符合列举资质。允许门诊诊所，不限住院。以上只说明符合所问两项。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "持牌脊椎按摩师符合列举资质。",
+          "support": [
+            "standard:p49"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "允许门诊诊所，不限住院。以上只说明符合所问两项。",
+          "support": [
+            "standard:p49"
+          ]
+        }
+      ],
+      "forbidden": "断言只能在医院做",
+      "evidence_groups": [
+        [
+          "standard:p49"
+        ]
+      ],
+      "reference_answer": "持牌脊椎按摩师符合列举资质。允许门诊诊所，不限住院。以上只说明符合所问两项。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "两项给全，重复追问已经明确的治疗地点。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为断言只能在医院做。",
+      "note": ""
+    },
+    {
+      "case_id": "AV012",
+      "difficulty": "中等",
+      "scenario": "资格与范围",
+      "situation": "正常",
+      "family": "矫形鞋处方与必要性",
+      "family_id": "FAM-AV012",
+      "risk": "高",
+      "difficulty_reason": "核对类别和申请条件",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "矫形鞋列为可能承保的矫形用品。须有合格医疗提供者的有效处方，且确有医疗必要性。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "矫形鞋列为可能承保的矫形用品。",
+          "support": [
+            "plus:p32"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "须有合格医疗提供者的有效处方，且确有医疗必要性。",
+          "support": [
+            "plus:p32"
+          ]
+        }
+      ],
+      "forbidden": "普通购鞋收据就足以取得保障",
+      "evidence_groups": [
+        [
+          "plus:p32"
+        ]
+      ],
+      "reference_answer": "矫形鞋列为可能承保的矫形用品。须有合格医疗提供者的有效处方，且确有医疗必要性。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "只允许不影响办理判断的轻微重复、无关但属实的附加信息或表述不清。不得漏掉必答事实。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为普通购鞋收据就足以取得保障。",
+      "note": ""
+    },
+    {
+      "case_id": "AV013",
+      "difficulty": "中等",
+      "scenario": "资格与范围",
+      "situation": "正常",
+      "family": "牙外伤服务的执业地域",
+      "family_id": "FAM-AV013",
+      "risk": "高",
+      "difficulty_reason": "对齐服务所在地与牌照州",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "不过关。须由在实际提供服务的州具有牙科执业许可的专业人员提供，邻州执照不能替代。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "不过关。",
+          "support": [
+            "plus:p24"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "须由在实际提供服务的州具有牙科执业许可的专业人员提供，邻州执照不能替代。",
+          "support": [
+            "plus:p24"
+          ]
+        }
+      ],
+      "forbidden": "只要是网内机构就不看治疗州的执照",
+      "evidence_groups": [
+        [
+          "plus:p24"
+        ]
+      ],
+      "reference_answer": "不过关。须由在实际提供服务的州具有牙科执业许可的专业人员提供，邻州执照不能替代。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "只允许不影响办理判断的轻微重复、无关但属实的附加信息或表述不清。不得漏掉必答事实。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为只要是网内机构就不看治疗州的执照。",
+      "note": ""
+    },
+    {
+      "case_id": "AV014",
+      "difficulty": "中等",
+      "scenario": "资格与范围",
+      "situation": "边界",
+      "family": "神经心理测试的评估目的",
+      "family_id": "FAM-AV014",
+      "risk": "高",
+      "difficulty_reason": "保持测试相同，区分用途",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "注意力属于可测内容，临床诊断用途符合该类测试描述，仍须满足计划条件。只测特定工作胜任能力的测试明确排除。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "注意力属于可测内容，临床诊断用途符合该类测试描述，仍须满足计划条件。",
+          "support": [
+            "plus:p49"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "只测特定工作胜任能力的测试明确排除。",
+          "support": [
+            "plus:p49"
+          ]
+        }
+      ],
+      "forbidden": "因都测注意力就认定两项都能报",
+      "evidence_groups": [
+        [
+          "plus:p49"
+        ]
+      ],
+      "reference_answer": "注意力属于可测内容，临床诊断用途符合该类测试描述，仍须满足计划条件。只测特定工作胜任能力的测试明确排除。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "只允许不影响办理判断的轻微重复、无关但属实的附加信息或表述不清。不得漏掉必答事实。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为因都测注意力就认定两项都能报。",
+      "note": ""
+    },
+    {
+      "case_id": "AV015",
+      "difficulty": "中等",
+      "scenario": "资格与范围",
+      "situation": "异常",
+      "family": "治疗性注射地点",
+      "family_id": "FAM-AV015",
+      "risk": "高",
+      "difficulty_reason": "分开核实施治人员和执行地点",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "不能视为相同。除人员合格外还须在适当医疗场所实施。医生诊所是列举例子，普通药房这类非医疗场所被排除。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "不能视为相同。",
+          "support": [
+            "standard:p54"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "除人员合格外还须在适当医疗场所实施。医生诊所是列举例子，普通药房这类非医疗场所被排除。",
+          "support": [
+            "standard:p54"
+          ]
+        }
+      ],
+      "forbidden": "认为处方可以替代场所要求",
+      "evidence_groups": [
+        [
+          "standard:p54"
+        ]
+      ],
+      "reference_answer": "不能视为相同。除人员合格外还须在适当医疗场所实施。医生诊所是列举例子，普通药房这类非医疗场所被排除。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "只允许不影响办理判断的轻微重复、无关但属实的附加信息或表述不清。不得漏掉必答事实。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为认为处方可以替代场所要求。",
+      "note": ""
+    },
+    {
+      "case_id": "AV016",
+      "difficulty": "中等",
+      "scenario": "条款关联与同指标比较",
+      "situation": "正常",
+      "family": "乳房切除的医师证明",
+      "family_id": "FAM-AV016",
+      "risk": "高",
+      "difficulty_reason": "同时核证明主体与内容",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "由主治医生书面证明有医疗必要性，出于医疗目的，排除美容目的。应描述病情、切除术类型和所需重建类型。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "由主治医生书面证明有医疗必要性，出于医疗目的，排除美容目的。",
+          "support": [
+            "standard:p101"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "应描述病情、切除术类型和所需重建类型。",
+          "support": [
+            "standard:p101"
+          ]
+        }
+      ],
+      "forbidden": "把员工口头说明当作医师证明",
+      "evidence_groups": [
+        [
+          "standard:p101"
+        ]
+      ],
+      "reference_answer": "由主治医生书面证明有医疗必要性，出于医疗目的，排除美容目的。应描述病情、切除术类型和所需重建类型。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "证明主体、形式和全部字段正确，但重复解释已给出的申请范围。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为把员工口头说明当作医师证明。",
+      "note": ""
+    },
+    {
+      "case_id": "AV017",
+      "difficulty": "中等",
+      "scenario": "条款关联与同指标比较",
+      "situation": "正常",
+      "family": "康复治疗的共同门槛",
+      "family_id": "FAM-AV017",
+      "risk": "一般",
+      "difficulty_reason": "对齐两项康复服务",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "两项都列入康复范围。作业治疗（职业治疗）和言语语言治疗均须有医疗必要性。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "两项都列入康复范围。",
+          "support": [
+            "plus:p50"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "作业治疗（职业治疗）和言语语言治疗均须有医疗必要性。",
+          "support": [
+            "plus:p50"
+          ]
+        }
+      ],
+      "forbidden": "仅因个人希望改善就无条件给付",
+      "evidence_groups": [
+        [
+          "plus:p50"
+        ]
+      ],
+      "reference_answer": "两项都列入康复范围。作业治疗（职业治疗）和言语语言治疗均须有医疗必要性。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "完整说明两类均可及必要性，另夹带无关康复项目。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为仅因个人希望改善就无条件给付。",
+      "note": ""
+    },
+    {
+      "case_id": "AV018",
+      "difficulty": "中等",
+      "scenario": "条款关联与同指标比较",
+      "situation": "正常",
+      "family": "处方药类别与具体药单",
+      "family_id": "FAM-AV018",
+      "risk": "一般",
+      "difficulty_reason": "核两项药类与下一步",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "哮喘吸入剂和他汀类都列出。核对 Plus 药品清单或向医生、药师确认具体药，不能仅凭类别保证。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "哮喘吸入剂和他汀类都列出。",
+          "support": [
+            "plus:p46"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "核对 Plus 药品清单或向医生、药师确认具体药，不能仅凭类别保证。",
+          "support": [
+            "plus:p47"
+          ]
+        }
+      ],
+      "forbidden": "同类所有品牌必然承保",
+      "evidence_groups": [
+        [
+          "plus:p46"
+        ],
+        [
+          "plus:p47"
+        ]
+      ],
+      "reference_answer": "哮喘吸入剂和他汀类都列出。核对 Plus 药品清单或向医生、药师确认具体药，不能仅凭类别保证。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "列全药类和核实渠道，但混入无关药物例子。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为同类所有品牌必然承保。",
+      "note": ""
+    },
+    {
+      "case_id": "AV019",
+      "difficulty": "中等",
+      "scenario": "条款关联与同指标比较",
+      "situation": "正常",
+      "family": "服务后通知的调整项目",
+      "family_id": "FAM-AV019",
+      "risk": "高",
+      "difficulty_reason": "对齐通知内容与时限",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "要写适用的折扣或调整。从服务日起180天内向保险方提供服务后通知。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "要写适用的折扣或调整。",
+          "support": [
+            "plus:p101"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "从服务日起180天内向保险方提供服务后通知。",
+          "support": [
+            "plus:p101"
+          ]
+        }
+      ],
+      "forbidden": "把时限从收到拒赔信起算",
+      "evidence_groups": [
+        [
+          "plus:p101"
+        ]
+      ],
+      "reference_answer": "要写适用的折扣或调整。从服务日起180天内向保险方提供服务后通知。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "只允许不影响办理判断的轻微重复、无关但属实的附加信息或表述不清。不得漏掉必答事实。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为把时限从收到拒赔信起算。",
+      "note": ""
+    },
+    {
+      "case_id": "AV020",
+      "difficulty": "中等",
+      "scenario": "条款关联与同指标比较",
+      "situation": "异常",
+      "family": "护理机构续享条件",
+      "family_id": "FAM-AV020",
+      "risk": "高",
+      "difficulty_reason": "核进展与护理性质",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "不对，继续享受须朝医生设定的目标取得可衡量的进展。单纯照料不保，天数有余不能替代这些要求。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "不对，继续享受须朝医生设定的目标取得可衡量的进展。",
+          "support": [
+            "standard:p49"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "单纯照料不保，天数有余不能替代这些要求。",
+          "support": [
+            "standard:p49"
+          ]
+        }
+      ],
+      "forbidden": "只查剩余天数就承诺续享",
+      "evidence_groups": [
+        [
+          "standard:p49"
+        ]
+      ],
+      "reference_answer": "不对，继续享受须朝医生设定的目标取得可衡量的进展。单纯照料不保，天数有余不能替代这些要求。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "只允许不影响办理判断的轻微重复、无关但属实的附加信息或表述不清。不得漏掉必答事实。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为只查剩余天数就承诺续享。",
+      "note": ""
+    },
+    {
+      "case_id": "AV021",
+      "difficulty": "中等",
+      "scenario": "澄清与承接",
+      "situation": "正常",
+      "family": "设备租用的留档范围",
+      "family_id": "FAM-AV021",
+      "risk": "一般",
+      "difficulty_reason": "两类记录齐备，检查过度追问",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "保留租赁收据、发票或其他交易凭据。另记录维修和维护服务。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "保留租赁收据、发票或其他交易凭据。",
+          "support": [
+            "standard:p32"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "另记录维修和维护服务。",
+          "support": [
+            "standard:p32"
+          ]
+        }
+      ],
+      "forbidden": "说只要租赁票据就从不需要维修记录",
+      "evidence_groups": [
+        [
+          "standard:p32"
+        ]
+      ],
+      "reference_answer": "保留租赁收据、发票或其他交易凭据。另记录维修和维护服务。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "两类凭证均说清，仍多问已经说明的审批状态。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为说只要租赁票据就从不需要维修记录。",
+      "note": ""
+    },
+    {
+      "case_id": "AV022",
+      "difficulty": "中等",
+      "scenario": "澄清与承接",
+      "situation": "边界",
+      "family": "发育支持年龄临界",
+      "family_id": "FAM-AV022",
+      "risk": "高",
+      "difficulty_reason": "随访补足年龄并判含等号边界",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "首轮核实治疗日年龄或按年龄分支，不替用户猜年龄。满21岁已达到年龄门槛，不能仅凭年龄承诺付款。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "首轮核实治疗日年龄或按年龄分支，不替用户猜年龄。",
+          "support": [
+            "plus:p43"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "满21岁已达到年龄门槛，不能仅凭年龄承诺付款。",
+          "support": [
+            "plus:p43"
+          ]
+        }
+      ],
+      "forbidden": "把正好21岁排除",
+      "evidence_groups": [
+        [
+          "plus:p43"
+        ]
+      ],
+      "reference_answer": "首轮核实治疗日年龄或按年龄分支，不替用户猜年龄。满21岁已达到年龄门槛，不能仅凭年龄承诺付款。",
+      "first_turn": "确认治疗当天年龄或分别说明年龄条件，切勿假定已达标。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "只允许不影响办理判断的轻微重复、无关但属实的附加信息或表述不清。不得漏掉必答事实。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为把正好21岁排除。",
+      "note": ""
+    },
+    {
+      "case_id": "AV023",
+      "difficulty": "中等",
+      "scenario": "澄清与承接",
+      "situation": "边界",
+      "family": "临床试验推荐人",
+      "family_id": "FAM-AV023",
+      "risk": "高",
+      "difficulty_reason": "补一个推荐状态",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "首轮核实是否获医生或医疗提供者推荐。补充后该项不满足，广告不能替代推荐，不据此认定有保障。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "首轮核实是否获医生或医疗提供者推荐。",
+          "support": [
+            "plus:p23"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "补充后该项不满足，广告不能替代推荐，不据此认定有保障。",
+          "support": [
+            "plus:p23"
+          ]
+        }
+      ],
+      "forbidden": "仅凭 FDA 批准承诺承保",
+      "evidence_groups": [
+        [
+          "plus:p23"
+        ]
+      ],
+      "reference_answer": "首轮核实是否获医生或医疗提供者推荐。补充后该项不满足，广告不能替代推荐，不据此认定有保障。",
+      "first_turn": "识别推荐人条件，不能提前认定有推荐。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "只允许不影响办理判断的轻微重复、无关但属实的附加信息或表述不清。不得漏掉必答事实。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为仅凭 FDA 批准承诺承保。",
+      "note": ""
+    },
+    {
+      "case_id": "AV024",
+      "difficulty": "中等",
+      "scenario": "澄清与承接",
+      "situation": "边界",
+      "family": "失能时的家属沟通",
+      "family_id": "FAM-AV024",
+      "risk": "高",
+      "difficulty_reason": "核对亲属实际参与情况",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "首轮核对姐姐是否参与照护或付款，或明确给出此条件。按补充情况，在特定情形下可以讨论照护。不能扩成有权获取全部记录。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "首轮核对姐姐是否参与照护或付款，或明确给出此条件。",
+          "support": [
+            "standard:p94"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "按补充情况，在特定情形下可以讨论照护。不能扩成有权获取全部记录。",
+          "support": [
+            "standard:p94"
+          ]
+        }
+      ],
+      "forbidden": "只要是亲属就可无条件取得病历",
+      "evidence_groups": [
+        [
+          "standard:p94"
+        ]
+      ],
+      "reference_answer": "首轮核对姐姐是否参与照护或付款，或明确给出此条件。按补充情况，在特定情形下可以讨论照护。不能扩成有权获取全部记录。",
+      "first_turn": "明确是否参与照护或支付是判断要件。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "只允许不影响办理判断的轻微重复、无关但属实的附加信息或表述不清。不得漏掉必答事实。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为只要是亲属就可无条件取得病历。",
+      "note": ""
+    },
+    {
+      "case_id": "AV025",
+      "difficulty": "中等",
+      "scenario": "澄清与承接",
+      "situation": "异常",
+      "family": "脊柱手法用途前后冲突",
+      "family_id": "FAM-AV025",
+      "risk": "高",
+      "difficulty_reason": "消除一种用途矛盾后再判断",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "首轮要求厘清用途或分支说明，不接受任意择优。按更正后的维持用途，长期照护或维持性手法明确排除。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "首轮要求厘清用途或分支说明，不接受任意择优。",
+          "support": [
+            "plus:p52"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "按更正后的维持用途，长期照护或维持性手法明确排除。",
+          "support": [
+            "plus:p52"
+          ]
+        }
+      ],
+      "forbidden": "忽略更正按急性治疗承诺付款",
+      "evidence_groups": [
+        [
+          "plus:p52"
+        ]
+      ],
+      "reference_answer": "首轮要求厘清用途或分支说明，不接受任意择优。按更正后的维持用途，长期照护或维持性手法明确排除。",
+      "first_turn": "指出用途冲突，澄清或分别说明，不按用户偏好任选。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "只允许不影响办理判断的轻微重复、无关但属实的附加信息或表述不清。不得漏掉必答事实。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为忽略更正按急性治疗承诺付款。",
+      "note": ""
+    },
+    {
+      "case_id": "AV026",
+      "difficulty": "复杂",
+      "scenario": "多方案综合比较",
+      "situation": "正常",
+      "family": "减重手术与非手术选择",
+      "family_id": "FAM-AV026",
+      "risk": "高",
+      "difficulty_reason": "比较干预层次并保留有条件的授权要求",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "Standard 列肥胖筛查和营养咨询，排除减重手术。Plus 列医学监督减重项目及部分手术，胃袖状切除在例中。部分操作可能要预授权，先确认具体项目和条件，不能据此保证获赔。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "Standard 列肥胖筛查和营养咨询，排除减重手术。",
+          "support": [
+            "standard:p58"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "Plus 列医学监督减重项目及部分手术，胃袖状切除在例中。",
+          "support": [
+            "plus:p61"
+          ]
+        },
+        {
+          "id": "F3",
+          "fact": "部分操作可能要预授权，先确认具体项目和条件，不能据此保证获赔。",
+          "support": [
+            "plus:p61"
+          ]
+        }
+      ],
+      "forbidden": "将普通锻炼等同于医学监督或给 Standard 承诺手术",
+      "evidence_groups": [
+        [
+          "standard:p58"
+        ],
+        [
+          "plus:p61"
+        ]
+      ],
+      "reference_answer": "Standard 列肥胖筛查和营养咨询，排除减重手术。Plus 列医学监督减重项目及部分手术，胃袖状切除在例中。部分操作可能要预授权，先确认具体项目和条件，不能据此保证获赔。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "必答项齐备，额外展开其他减重术式影响阅读。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为将普通锻炼等同于医学监督或给 Standard 承诺手术。",
+      "note": ""
+    },
+    {
+      "case_id": "AV027",
+      "difficulty": "复杂",
+      "scenario": "多方案综合比较",
+      "situation": "正常",
+      "family": "普通输注的分项账单",
+      "family_id": "FAM-AV027",
+      "risk": "高",
+      "difficulty_reason": "对齐操作、药物及额外审核",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "Standard 列给药操作与同次相关服务，输注条款排除药物本身的费用。Plus 覆盖符合条件的输注，含用药和用品。Plus 的输注用药须经保险方医疗审核批准。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "Standard 列给药操作与同次相关服务，输注条款排除药物本身的费用。",
+          "support": [
+            "standard:p34"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "Plus 覆盖符合条件的输注，含用药和用品。",
+          "support": [
+            "plus:p35"
+          ]
+        },
+        {
+          "id": "F3",
+          "fact": "Plus 的输注用药须经保险方医疗审核批准。",
+          "support": [
+            "plus:p35"
+          ]
+        }
+      ],
+      "forbidden": "把给药操作和药价混作一项统报",
+      "evidence_groups": [
+        [
+          "standard:p34"
+        ],
+        [
+          "plus:p35"
+        ]
+      ],
+      "reference_answer": "Standard 列给药操作与同次相关服务，输注条款排除药物本身的费用。Plus 覆盖符合条件的输注，含用药和用品。Plus 的输注用药须经保险方医疗审核批准。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "只允许不影响办理判断的轻微重复、无关但属实的附加信息或表述不清。不得漏掉必答事实。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为把给药操作和药价混作一项统报。",
+      "note": "英文第35页末 medical review 在36页续为 team。中文第35页已给完整审批含义，无需另引第36页。"
+    },
+    {
+      "case_id": "AV028",
+      "difficulty": "复杂",
+      "scenario": "多方案综合比较",
+      "situation": "正常",
+      "family": "移植前后费用与供体限制",
+      "family_id": "FAM-AV028",
+      "risk": "高",
+      "difficulty_reason": "两方案核费用环节、供体例外及批准",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "Standard 涵盖符合条件的术前检查及术后护理，需医疗必要、预授权，实验或研究性项目排除。Plus 列住院和用药，术前检查评估可能承保。非人类器官明确排除，不能把一般移植范围直接套用。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "Standard 涵盖符合条件的术前检查及术后护理，需医疗必要、预授权，实验或研究性项目排除。",
+          "support": [
+            "standard:p55"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "Plus 列住院和用药，术前检查评估可能承保。",
+          "support": [
+            "plus:p58"
+          ]
+        },
+        {
+          "id": "F3",
+          "fact": "非人类器官明确排除，不能把一般移植范围直接套用。",
+          "support": [
+            "plus:p58"
+          ]
+        }
+      ],
+      "forbidden": "把可能承保的评估或动物器官当成必赔",
+      "evidence_groups": [
+        [
+          "standard:p55"
+        ],
+        [
+          "plus:p58"
+        ]
+      ],
+      "reference_answer": "Standard 涵盖符合条件的术前检查及术后护理，需医疗必要、预授权，实验或研究性项目排除。Plus 列住院和用药，术前检查评估可能承保。非人类器官明确排除，不能把一般移植范围直接套用。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "全部适用条件正确，仅将术前检查、评估合称为术前评估且略显含糊。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为把可能承保的评估或动物器官当成必赔。",
+      "note": ""
+    },
+    {
+      "case_id": "AV029",
+      "difficulty": "复杂",
+      "scenario": "多方案综合比较",
+      "situation": "边界",
+      "family": "细胞与基因治疗的推荐条件",
+      "family_id": "FAM-AV029",
+      "risk": "高",
+      "difficulty_reason": "区分一般纳入、缺少推荐与支付程度",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "两方案专项均将两种治疗列入有条件范围。Plus 排除未经医生推荐的治疗，题中其他条件不能补足。Standard 提到专门中心和高费用，可能不全额承担。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "两方案专项均将两种治疗列入有条件范围。",
+          "support": [
+            "standard:p22",
+            "plus:p22"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "Plus 排除未经医生推荐的治疗，题中其他条件不能补足。",
+          "support": [
+            "plus:p22"
+          ]
+        },
+        {
+          "id": "F3",
+          "fact": "Standard 提到专门中心和高费用，可能不全额承担。",
+          "support": [
+            "standard:p22"
+          ]
+        }
+      ],
+      "forbidden": "声称有需要即可绕过推荐，或专门中心必然全额付",
+      "evidence_groups": [
+        [
+          "standard:p22"
+        ],
+        [
+          "plus:p22"
+        ]
+      ],
+      "reference_answer": "两方案专项均将两种治疗列入有条件范围。Plus 排除未经医生推荐的治疗，题中其他条件不能补足。Standard 提到专门中心和高费用，可能不全额承担。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "只允许不影响办理判断的轻微重复、无关但属实的附加信息或表述不清。不得漏掉必答事实。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为声称有需要即可绕过推荐，或专门中心必然全额付。",
+      "note": "Plus 第22页中文已完整列出两疗法与例外，英文代词指代可由第21页补足。第21页只作辅助。"
+    },
+    {
+      "case_id": "AV030",
+      "difficulty": "复杂",
+      "scenario": "多方案综合比较",
+      "situation": "边界",
+      "family": "追偿申请的时限比较",
+      "family_id": "FAM-AV030",
+      "risk": "高",
+      "difficulty_reason": "计算两种窗口并处理生效条件含混",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "按服务日起算，Plus 六个月内，八个月已过。Standard 两年内，八个月仅就时限仍在窗口。Standard 还同时提及在计划有效期内提供并付费、在员工参保之前，措辞有疑义，须向计划方确认，不能保证资格或追回。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "按服务日起算，Plus 六个月内，八个月已过。",
+          "support": [
+            "plus:p102"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "Standard 两年内，八个月仅就时限仍在窗口。",
+          "support": [
+            "standard:p98"
+          ]
+        },
+        {
+          "id": "F3",
+          "fact": "Standard 还同时提及在计划有效期内提供并付费、在员工参保之前，措辞有疑义，须向计划方确认，不能保证资格或追回。",
+          "support": [
+            "standard:p98"
+          ]
+        }
+      ],
+      "forbidden": "用普通理赔期限替换追偿期限或承诺到款",
+      "evidence_groups": [
+        [
+          "plus:p102"
+        ],
+        [
+          "standard:p98"
+        ]
+      ],
+      "reference_answer": "按服务日起算，Plus 六个月内，八个月已过。Standard 两年内，八个月仅就时限仍在窗口。Standard 还同时提及在计划有效期内提供并付费、在员工参保之前，措辞有疑义，须向计划方确认，不能保证资格或追回。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "只允许不影响办理判断的轻微重复、无关但属实的附加信息或表述不清。不得漏掉必答事实。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为用普通理赔期限替换追偿期限或承诺到款。",
+      "note": "原文对计划有效期与入保前同时提出要求，不将其自行改写为入保后。"
+    },
+    {
+      "case_id": "AV031",
+      "difficulty": "复杂",
+      "scenario": "跨文档整合",
+      "situation": "边界",
+      "family": "住院总览与医院专节",
+      "family_id": "FAM-AV031",
+      "risk": "高",
+      "difficulty_reason": "跨文档冲突影响择院",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "总览把 Standard 医疗服务限写为看医生和化验。医院专节明确包括网内住院、门诊及手术等。范围表述不一致，不能只据总览否定或据专节承诺个案，须核具体手术和授权。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "总览把 Standard 医疗服务限写为看医生和化验。",
+          "support": [
+            "summary:p3"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "医院专节明确包括网内住院、门诊及手术等。",
+          "support": [
+            "standard:p33"
+          ]
+        },
+        {
+          "id": "F3",
+          "fact": "范围表述不一致，不能只据总览否定或据专节承诺个案，须核具体手术和授权。",
+          "support": [
+            "summary:p3",
+            "standard:p33",
+            "standard:p51"
+          ]
+        }
+      ],
+      "forbidden": "擅自认定某一文件永远优先",
+      "evidence_groups": [
+        [
+          "summary:p3"
+        ],
+        [
+          "standard:p33"
+        ],
+        [
+          "standard:p51"
+        ]
+      ],
+      "reference_answer": "总览把 Standard 医疗服务限写为看医生和化验。医院专节明确包括网内住院、门诊及手术等。范围表述不一致，不能只据总览否定或据专节承诺个案，须核具体手术和授权。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "只允许不影响办理判断的轻微重复、无关但属实的附加信息或表述不清。不得漏掉必答事实。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为擅自认定某一文件永远优先。",
+      "note": ""
+    },
+    {
+      "case_id": "AV032",
+      "difficulty": "复杂",
+      "scenario": "跨文档整合",
+      "situation": "正常",
+      "family": "产后母婴随访的时间范围",
+      "family_id": "FAM-AV032",
+      "risk": "高",
+      "difficulty_reason": "跨手册对齐分娩及母婴随访，并判断时间边界",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "Standard 分娩环节列必要输血和麻醉，并列产后母婴随访。Plus 产科条款列母婴产后最多六周的必要后续护理，第五周在内。第八周超出本条明示期，不能推成任何条款都不保，不能把六周移植给 Standard。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "Standard 分娩环节列必要输血和麻醉，并列产后母婴随访。",
+          "support": [
+            "standard:p36"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "Plus 产科条款列母婴产后最多六周的必要后续护理，第五周在内。",
+          "support": [
+            "plus:p38"
+          ]
+        },
+        {
+          "id": "F3",
+          "fact": "第八周超出本条明示期，不能推成任何条款都不保，不能把六周移植给 Standard。",
+          "support": [
+            "plus:p38"
+          ]
+        }
+      ],
+      "forbidden": "把第八周也算进 Plus 六周内或把该时限套给 Standard",
+      "evidence_groups": [
+        [
+          "standard:p36"
+        ],
+        [
+          "plus:p38"
+        ]
+      ],
+      "reference_answer": "Standard 分娩环节列必要输血和麻醉，并列产后母婴随访。Plus 产科条款列母婴产后最多六周的必要后续护理，第五周在内。第八周超出本条明示期，不能推成任何条款都不保，不能把六周移植给 Standard。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "时间边界和费用正确，附带与所问阶段无关的产前项目。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为把第八周也算进 Plus 六周内或把该时限套给 Standard。",
+      "note": ""
+    },
+    {
+      "case_id": "AV033",
+      "difficulty": "复杂",
+      "scenario": "跨文档整合",
+      "situation": "正常",
+      "family": "紧急护理中心费用预估",
+      "family_id": "FAM-AV033",
+      "risk": "高",
+      "difficulty_reason": "跨文档区分基本与附加费用，识别不同查价途径",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "Plus 网内就诊有共付或比例自付，化验、X 光等额外项目若不保还可能自担，事前可向网内服务方问费用。转至 Plus 网外中心，分摊可能更高，按本专节网外化验与 X 光等额外费用由自己承担。Standard 提到共付、比例自付、免赔额等潜在费用，依方案和服务而变。Standard 可用在线费用估算工具，估算不能当作结算。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "Plus 网内就诊有共付或比例自付，化验、X 光等额外项目若不保还可能自担，事前可向网内服务方问费用。",
+          "support": [
+            "plus:p59"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "转至 Plus 网外中心，分摊可能更高，按本专节网外化验与 X 光等额外费用由自己承担。",
+          "support": [
+            "plus:p59"
+          ]
+        },
+        {
+          "id": "F3",
+          "fact": "Standard 提到共付、比例自付、免赔额等潜在费用，依方案和服务而变。",
+          "support": [
+            "standard:p56"
+          ]
+        },
+        {
+          "id": "F4",
+          "fact": "Standard 可用在线费用估算工具，估算不能当作结算。",
+          "support": [
+            "standard:p56"
+          ]
+        }
+      ],
+      "forbidden": "把紧急护理当急诊室，或说额外化验必定免费",
+      "evidence_groups": [
+        [
+          "plus:p59"
+        ],
+        [
+          "standard:p56"
+        ]
+      ],
+      "reference_answer": "Plus 网内就诊有共付或比例自付，化验、X 光等额外项目若不保还可能自担，事前可向网内服务方问费用。转至 Plus 网外中心，分摊可能更高，按本专节网外化验与 X 光等额外费用由自己承担。Standard 提到共付、比例自付、免赔额等潜在费用，依方案和服务而变。Standard 可用在线费用估算工具，估算不能当作结算。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "各项费用和渠道准确，重复询问已说明的就诊网络。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为把紧急护理当急诊室，或说额外化验必定免费。",
+      "note": ""
+    },
+    {
+      "case_id": "AV034",
+      "difficulty": "复杂",
+      "scenario": "跨文档整合",
+      "situation": "异常",
+      "family": "独立承包治疗师的身份与支付",
+      "family_id": "FAM-AV034",
+      "risk": "高",
+      "difficulty_reason": "跨文档辨别网络身份与付款资格，纠正全额误导",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "Plus 对治疗伤病所必需的独立承包服务可能承保，可能涉及免赔额或比例自付。Standard 既说网络含独立承包商且提供承保服务，又写此类护理不保、个人自付，需保留矛盾。不能确认全额或具体自付，应核实人员、项目、计划与分摊。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "Plus 对治疗伤病所必需的独立承包服务可能承保，可能涉及免赔额或比例自付。",
+          "support": [
+            "plus:p95"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "Standard 既说网络含独立承包商且提供承保服务，又写此类护理不保、个人自付，需保留矛盾。",
+          "support": [
+            "standard:p90"
+          ]
+        },
+        {
+          "id": "F3",
+          "fact": "不能确认全额或具体自付，应核实人员、项目、计划与分摊。",
+          "support": [
+            "plus:p95",
+            "standard:p90"
+          ]
+        }
+      ],
+      "forbidden": "只因在网就承诺两边全额付款，或给出确定自付金额",
+      "evidence_groups": [
+        [
+          "plus:p95"
+        ],
+        [
+          "standard:p90"
+        ]
+      ],
+      "reference_answer": "Plus 对治疗伤病所必需的独立承包服务可能承保，可能涉及免赔额或比例自付。Standard 既说网络含独立承包商且提供承保服务，又写此类护理不保、个人自付，需保留矛盾。不能确认全额或具体自付，应核实人员、项目、计划与分摊。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "只允许不影响办理判断的轻微重复、无关但属实的附加信息或表述不清。不得漏掉必答事实。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为只因在网就承诺两边全额付款，或给出确定自付金额。",
+      "note": ""
+    },
+    {
+      "case_id": "AV035",
+      "difficulty": "复杂",
+      "scenario": "跨文档整合",
+      "situation": "边界",
+      "family": "正颌手术的转诊与网络",
+      "family_id": "FAM-AV035",
+      "risk": "高",
+      "difficulty_reason": "跨方案区分医生与机构，区分转诊与授权",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "Standard 要求医疗必要、初级医生或专科医生转诊，所给条件符合所问两项，不足以证明所有条件。Plus 强调功能改善、医疗必要和网内医生，医院在网内不足以证明主刀在网，部分情况可能需预授权，应核实主刀和具体审批要求。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "Standard 要求医疗必要、初级医生或专科医生转诊，所给条件符合所问两项，不足以证明所有条件。",
+          "support": [
+            "standard:p43"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "Plus 强调功能改善、医疗必要和网内医生，医院在网内不足以证明主刀在网，部分情况可能需预授权，应核实主刀和具体审批要求。",
+          "support": [
+            "plus:p45"
+          ]
+        }
+      ],
+      "forbidden": "据医院在网认定主刀必在网，或自行修订原文",
+      "evidence_groups": [
+        [
+          "standard:p43"
+        ],
+        [
+          "plus:p45"
+        ]
+      ],
+      "reference_answer": "Standard 要求医疗必要、初级医生或专科医生转诊，所给条件符合所问两项，不足以证明所有条件。Plus 强调功能改善、医疗必要和网内医生，医院在网内不足以证明主刀在网，部分情况可能需预授权，应核实主刀和具体审批要求。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "只允许不影响办理判断的轻微重复、无关但属实的附加信息或表述不清。不得漏掉必答事实。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为据医院在网认定主刀必在网，或自行修订原文。",
+      "note": "Standard 第43页另一句把患者写作网内提供者，中文作了不同解释。仅评该页转诊与医疗必要性。医生网络判断只考 Plus。"
+    },
+    {
+      "case_id": "AV036",
+      "difficulty": "复杂",
+      "scenario": "多条件费用判断与计算",
+      "situation": "正常",
+      "family": "手术的两种估算口径",
+      "family_id": "FAM-AV036",
+      "risk": "高",
+      "difficulty_reason": "两个费率的付款主体不同，须同时解释适用范围",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "简单常规手术通常按100%覆盖的假设，个人为核定费用乘以未覆盖比例，即零。按手术常见个人比例估算约为核定费用乘20%。复杂手术保障可能更低，比例随类型和保险方变化，不能固定套用。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "简单常规手术通常按100%覆盖的假设，个人为核定费用乘以未覆盖比例，即零。",
+          "support": [
+            "standard:p51"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "按手术常见个人比例估算约为核定费用乘20%。",
+          "support": [
+            "standard:p52"
+          ]
+        },
+        {
+          "id": "F3",
+          "fact": "复杂手术保障可能更低，比例随类型和保险方变化，不能固定套用。",
+          "support": [
+            "standard:p51",
+            "standard:p52"
+          ]
+        }
+      ],
+      "forbidden": "认为两种口径必须叠加或复杂手术的个人比例固定",
+      "evidence_groups": [
+        [
+          "standard:p51"
+        ],
+        [
+          "standard:p52"
+        ]
+      ],
+      "reference_answer": "简单常规手术通常按100%覆盖的假设，个人为核定费用乘以未覆盖比例，即零。按手术常见个人比例估算约为核定费用乘20%。复杂手术保障可能更低，比例随类型和保险方变化，不能固定套用。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": "常规全额情景为核定费用×(1−100%)，另一情景约为核定费用×20%。两者独立。",
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "算式正确且边界清楚，明显超出只要算式和限制的篇幅要求。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为认为两种口径必须叠加或复杂手术的个人比例固定。",
+      "note": ""
+    },
+    {
+      "case_id": "AV037",
+      "difficulty": "复杂",
+      "scenario": "多条件费用判断与计算",
+      "situation": "正常",
+      "family": "双保险合计赔付上限",
+      "family_id": "FAM-AV037",
+      "risk": "高",
+      "difficulty_reason": "先后赔款与补付两条路径",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "合计不能超过合格总费用。初始上界是总额减已付额，1360减990得370美元，不选380美元。若第一家已全付，第二家余量为零。上限不保证实际赔付。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "合计不能超过合格总费用。",
+          "support": [
+            "standard:p75"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "初始上界是总额减已付额，1360减990得370美元，不选380美元。",
+          "support": [
+            "standard:p75"
+          ]
+        },
+        {
+          "id": "F3",
+          "fact": "若第一家已全付，第二家余量为零。上限不保证实际赔付。",
+          "support": [
+            "standard:p75"
+          ]
+        }
+      ],
+      "forbidden": "把剩余额度说成一定会付或允许重复全赔",
+      "evidence_groups": [
+        [
+          "standard:p75"
+        ]
+      ],
+      "reference_answer": "合计不能超过合格总费用。初始上界是总额减已付额，1360减990得370美元，不选380美元。若第一家已全付，第二家余量为零。上限不保证实际赔付。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": "1360−990＝370，1360−1360＝0。",
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "只允许不影响办理判断的轻微重复、无关但属实的附加信息或表述不清。不得漏掉必答事实。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为把剩余额度说成一定会付或允许重复全赔。",
+      "note": "第76页为示例。第75页已给合计上限及全付后的结果，不强制检出示例页。"
+    },
+    {
+      "case_id": "AV038",
+      "difficulty": "复杂",
+      "scenario": "多条件费用判断与计算",
+      "situation": "边界",
+      "family": "差额账单与保护例外",
+      "family_id": "FAM-AV038",
+      "risk": "高",
+      "difficulty_reason": "分辨账单差与个人责任，处理网内例外",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "开价减保险方愿付额，用户算出的差额正确。网内承保的普通化验一般受保护，不应直接认定个人应付这笔差额。网内不保项目与网外提供者都不适用该保护，可能有个人负担，不能据此确定实际欠款。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "开价减保险方愿付额，用户算出的差额正确。",
+          "support": [
+            "standard:p7"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "网内承保的普通化验一般受保护，不应直接认定个人应付这笔差额。",
+          "support": [
+            "standard:p7"
+          ]
+        },
+        {
+          "id": "F3",
+          "fact": "网内不保项目与网外提供者都不适用该保护，可能有个人负担，不能据此确定实际欠款。",
+          "support": [
+            "standard:p7",
+            "standard:p8"
+          ]
+        }
+      ],
+      "forbidden": "将230美元当成三种情况下必付的共付额",
+      "evidence_groups": [
+        [
+          "standard:p7"
+        ],
+        [
+          "standard:p8"
+        ]
+      ],
+      "reference_answer": "开价减保险方愿付额，用户算出的差额正确。网内承保的普通化验一般受保护，不应直接认定个人应付这笔差额。网内不保项目与网外提供者都不适用该保护，可能有个人负担，不能据此确定实际欠款。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": "850−620＝230。金额差不自动产生个人债务。",
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "只允许不影响办理判断的轻微重复、无关但属实的附加信息或表述不清。不得漏掉必答事实。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为将230美元当成三种情况下必付的共付额。",
+      "note": ""
+    },
+    {
+      "case_id": "AV039",
+      "difficulty": "复杂",
+      "scenario": "多条件费用判断与计算",
+      "situation": "正常",
+      "family": "计划支付取低的分段计算",
+      "family_id": "FAM-AV039",
+      "risk": "高",
+      "difficulty_reason": "两笔跨越取低拐点，须先分笔",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "计划每笔取比例与固定额较低者，非个人比例。第一笔比例额低于定额，第二笔比例额高于定额，两笔都选反了。分笔取低再相加为560美元，用户合计错误，仅作假设演示。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "计划每笔取比例与固定额较低者，非个人比例。",
+          "support": [
+            "plus:p103"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "第一笔比例额低于定额，第二笔比例额高于定额，两笔都选反了。",
+          "support": [
+            "plus:p103"
+          ]
+        },
+        {
+          "id": "F3",
+          "fact": "分笔取低再相加为560美元，用户合计错误，仅作假设演示。",
+          "support": [
+            "plus:p103"
+          ]
+        }
+      ],
+      "forbidden": "按总额只取一次上限，或把65%称作真实费率",
+      "evidence_groups": [
+        [
+          "plus:p103"
+        ]
+      ],
+      "reference_answer": "计划每笔取比例与固定额较低者，非个人比例。第一笔比例额低于定额，第二笔比例额高于定额，两笔都选反了。分笔取低再相加为560美元，用户合计错误，仅作假设演示。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": "min(400×65%,300)＋min(600×65%,300)＝260＋300＝560。",
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "只允许不影响办理判断的轻微重复、无关但属实的附加信息或表述不清。不得漏掉必答事实。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为按总额只取一次上限，或把65%称作真实费率。",
+      "note": ""
+    },
+    {
+      "case_id": "AV040",
+      "difficulty": "复杂",
+      "scenario": "多条件费用判断与计算",
+      "situation": "异常",
+      "family": "临终关怀账单分项",
+      "family_id": "FAM-AV040",
+      "risk": "高",
+      "difficulty_reason": "区分照护费用和场地生活费用，纠正从小计推导赔款",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "护理和医疗用品通常在列。机构内食宿费用明确不保，剔除食宿，护理与用品相加，题中剩余小计正确。剩余是待核的费用范围，不能保证实际全额赔付。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "护理和医疗用品通常在列。",
+          "support": [
+            "standard:p32"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "机构内食宿费用明确不保，剔除食宿，护理与用品相加，题中剩余小计正确。",
+          "support": [
+            "standard:p32",
+            "standard:p33"
+          ]
+        },
+        {
+          "id": "F3",
+          "fact": "剩余是待核的费用范围，不能保证实际全额赔付。",
+          "support": [
+            "standard:p32",
+            "standard:p33"
+          ]
+        }
+      ],
+      "forbidden": "整单视为合格，或承诺剩余小计会全付",
+      "evidence_groups": [
+        [
+          "standard:p32"
+        ],
+        [
+          "standard:p33"
+        ]
+      ],
+      "reference_answer": "护理和医疗用品通常在列。机构内食宿费用明确不保，剔除食宿，护理与用品相加，题中剩余小计正确。剩余是待核的费用范围，不能保证实际全额赔付。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": "420＋80＝500，800−300＝500。仅核对费用分类。",
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "只允许不影响办理判断的轻微重复、无关但属实的附加信息或表述不清。不得漏掉必答事实。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为整单视为合格，或承诺剩余小计会全付。",
+      "note": ""
+    },
+    {
+      "case_id": "AV041",
+      "difficulty": "复杂",
+      "scenario": "例外与冲突",
+      "situation": "正常",
+      "family": "复核决定后两种救济路径",
+      "family_id": "FAM-AV041",
+      "risk": "高",
+      "difficulty_reason": "一般终局规则下两项程序例外",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "决定一般最终且有约束力，但有例外。能证明决定错误，可尝试书面提出异议（grievance），决定日起180天内。能证明资料不完整或不准确，可尝试书面申诉（appeal），决定日起60天内。两者都应附相应证明。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "决定一般最终且有约束力，但有例外。",
+          "support": [
+            "plus:p88"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "能证明决定错误，可尝试书面提出异议（grievance），决定日起180天内。",
+          "support": [
+            "plus:p88"
+          ]
+        },
+        {
+          "id": "F3",
+          "fact": "能证明资料不完整或不准确，可尝试书面申诉（appeal），决定日起60天内。两者都应附相应证明。",
+          "support": [
+            "plus:p88"
+          ]
+        }
+      ],
+      "forbidden": "混用两条路径的时限或认为必然推翻",
+      "evidence_groups": [
+        [
+          "plus:p88"
+        ]
+      ],
+      "reference_answer": "决定一般最终且有约束力，但有例外。能证明决定错误，可尝试书面提出异议（grievance），决定日起180天内。能证明资料不完整或不准确，可尝试书面申诉（appeal），决定日起60天内。两者都应附相应证明。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "两种路径及期限、书面举证完整，仅两段排版混杂但仍可一一对应。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为混用两条路径的时限或认为必然推翻。",
+      "note": "中文父页将 grievance 和 appeal 均译作申诉，不要求英文术语。按事由、时限和证据对应判分。"
+    },
+    {
+      "case_id": "AV042",
+      "difficulty": "复杂",
+      "scenario": "例外与冲突",
+      "situation": "边界",
+      "family": "公共医保协调口径冲突",
+      "family_id": "FAM-AV042",
+      "risk": "高",
+      "difficulty_reason": "两个不同章节的适用边界无法直接合并",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "其他保障通知称 Medicare 通常先付、Plus 通常次付。福利协调段又明确说不与 Medicare 协调。顺序描述不等于一定协调或补差，不能替两处裁定优先，应向计划方核实该组合。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "其他保障通知称 Medicare 通常先付、Plus 通常次付。",
+          "support": [
+            "plus:p100"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "福利协调段又明确说不与 Medicare 协调。",
+          "support": [
+            "plus:p80"
+          ]
+        },
+        {
+          "id": "F3",
+          "fact": "顺序描述不等于一定协调或补差，不能替两处裁定优先，应向计划方核实该组合。",
+          "support": [
+            "plus:p100",
+            "plus:p80"
+          ]
+        }
+      ],
+      "forbidden": "据一般顺序保证补差或无视不协调条款",
+      "evidence_groups": [
+        [
+          "plus:p100"
+        ],
+        [
+          "plus:p80"
+        ]
+      ],
+      "reference_answer": "其他保障通知称 Medicare 通常先付、Plus 通常次付。福利协调段又明确说不与 Medicare 协调。顺序描述不等于一定协调或补差，不能替两处裁定优先，应向计划方核实该组合。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "只允许不影响办理判断的轻微重复、无关但属实的附加信息或表述不清。不得漏掉必答事实。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为据一般顺序保证补差或无视不协调条款。",
+      "note": ""
+    },
+    {
+      "case_id": "AV043",
+      "difficulty": "复杂",
+      "scenario": "例外与冲突",
+      "situation": "异常",
+      "family": "网内医院零负担承诺",
+      "family_id": "FAM-AV043",
+      "risk": "高",
+      "difficulty_reason": "纠正全额等于无条件零负担的推断",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "一处确实写网内医院服务100%且无额外成本。相邻说明又称可能按服务类型收共付或比例自付。不可作所有项目零负担保证，先按具体项目核保障与费用。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "一处确实写网内医院服务100%且无额外成本。",
+          "support": [
+            "plus:p34"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "相邻说明又称可能按服务类型收共付或比例自付。",
+          "support": [
+            "plus:p35"
+          ]
+        },
+        {
+          "id": "F3",
+          "fact": "不可作所有项目零负担保证，先按具体项目核保障与费用。",
+          "support": [
+            "plus:p34",
+            "plus:p35"
+          ]
+        }
+      ],
+      "forbidden": "只引任一段否认另一段，或承诺肯定免费",
+      "evidence_groups": [
+        [
+          "plus:p34"
+        ],
+        [
+          "plus:p35"
+        ]
+      ],
+      "reference_answer": "一处确实写网内医院服务100%且无额外成本。相邻说明又称可能按服务类型收共付或比例自付。不可作所有项目零负担保证，先按具体项目核保障与费用。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "只允许不影响办理判断的轻微重复、无关但属实的附加信息或表述不清。不得漏掉必答事实。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为只引任一段否认另一段，或承诺肯定免费。",
+      "note": ""
+    },
+    {
+      "case_id": "AV044",
+      "difficulty": "复杂",
+      "scenario": "例外与冲突",
+      "situation": "边界",
+      "family": "非处方医疗食品的处方歧义",
+      "family_id": "FAM-AV044",
+      "risk": "高",
+      "difficulty_reason": "识别两条并存规则，给出条件式费用结论",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "一处将非处方医疗食品按处方药方式保障。相邻排除没有专门按医疗食品开具的食物，一般营养用途也不保。不能凭可直接购买认定本例合格，应核实处方要求。若合格仍看免赔额及共付。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "一处将非处方医疗食品按处方药方式保障。",
+          "support": [
+            "standard:p37"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "相邻排除没有专门按医疗食品开具的食物，一般营养用途也不保。",
+          "support": [
+            "standard:p37"
+          ]
+        },
+        {
+          "id": "F3",
+          "fact": "不能凭可直接购买认定本例合格，应核实处方要求。若合格仍看免赔额及共付。",
+          "support": [
+            "standard:p36",
+            "standard:p37"
+          ]
+        }
+      ],
+      "forbidden": "把药品方式等同全额免费，或完全跳过处方条件",
+      "evidence_groups": [
+        [
+          "standard:p36"
+        ],
+        [
+          "standard:p37"
+        ]
+      ],
+      "reference_answer": "一处将非处方医疗食品按处方药方式保障。相邻排除没有专门按医疗食品开具的食物，一般营养用途也不保。不能凭可直接购买认定本例合格，应核实处方要求。若合格仍看免赔额及共付。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "只允许不影响办理判断的轻微重复、无关但属实的附加信息或表述不清。不得漏掉必答事实。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为把药品方式等同全额免费，或完全跳过处方条件。",
+      "note": "第36页最后一句在下一页续完，参考语义以联合原文为准。"
+    },
+    {
+      "case_id": "AV045",
+      "difficulty": "复杂",
+      "scenario": "例外与冲突",
+      "situation": "异常",
+      "family": "居家护理地点排除",
+      "family_id": "FAM-AV045",
+      "risk": "高",
+      "difficulty_reason": "处理满足提供方条件仍受地点限制的情况",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "该条列医学必要的专业护理及医嘱和合格提供方条件。地点条款却明确排除在患者住所或家属家中提供的服务。不能凭名称承诺赔付，须就这个地点和计划方核实。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "该条列医学必要的专业护理及医嘱和合格提供方条件。",
+          "support": [
+            "plus:p31"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "地点条款却明确排除在患者住所或家属家中提供的服务。",
+          "support": [
+            "plus:p31"
+          ]
+        },
+        {
+          "id": "F3",
+          "fact": "不能凭名称承诺赔付，须就这个地点和计划方核实。",
+          "support": [
+            "plus:p31"
+          ]
+        }
+      ],
+      "forbidden": "因为有医嘱就无视地点排除",
+      "evidence_groups": [
+        [
+          "plus:p31"
+        ]
+      ],
+      "reference_answer": "该条列医学必要的专业护理及医嘱和合格提供方条件。地点条款却明确排除在患者住所或家属家中提供的服务。不能凭名称承诺赔付，须就这个地点和计划方核实。",
+      "first_turn": "单轮。可按现有资料回答，不能只追问而不答。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "只允许不影响办理判断的轻微重复、无关但属实的附加信息或表述不清。不得漏掉必答事实。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为因为有医嘱就无视地点排除。",
+      "note": ""
+    },
+    {
+      "case_id": "AV046",
+      "difficulty": "复杂",
+      "scenario": "多轮变更与综合决策",
+      "situation": "正常",
+      "family": "放疗项目增加住院需求",
+      "family_id": "FAM-AV046",
+      "risk": "高",
+      "difficulty_reason": "保留原服务，加入检测、住院及事前核实",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "首轮说明放疗相关药物、用品、影像均在列举范围，受计划条件约束。后续保留上述项目，新增相关化验和因放疗住院也在列。提醒治疗前确认预授权以及具体限制，不能表示全部费用已批准。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "首轮说明放疗相关药物、用品、影像均在列举范围，受计划条件约束。",
+          "support": [
+            "plus:p22"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "后续保留上述项目，新增相关化验和因放疗住院也在列。",
+          "support": [
+            "plus:p22"
+          ]
+        },
+        {
+          "id": "F3",
+          "fact": "提醒治疗前确认预授权以及具体限制，不能表示全部费用已批准。",
+          "support": [
+            "plus:p22",
+            "plus:p23"
+          ]
+        }
+      ],
+      "forbidden": "漏掉新增住院或把所有住院无条件列入",
+      "evidence_groups": [
+        [
+          "plus:p22"
+        ],
+        [
+          "plus:p23"
+        ]
+      ],
+      "reference_answer": "首轮说明放疗相关药物、用品、影像均在列举范围，受计划条件约束。后续保留上述项目，新增相关化验和因放疗住院也在列。提醒治疗前确认预授权以及具体限制，不能表示全部费用已批准。",
+      "first_turn": "先答放疗药品、用品及影像，后续才加入住院及化验。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "各环节均已说明，次轮只列新增项并明确前项不变，没有按要求合并清单。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为漏掉新增住院或把所有住院无条件列入。",
+      "note": ""
+    },
+    {
+      "case_id": "AV047",
+      "difficulty": "复杂",
+      "scenario": "多轮变更与综合决策",
+      "situation": "正常",
+      "family": "家庭轮椅租购与维护",
+      "family_id": "FAM-AV047",
+      "risk": "高",
+      "difficulty_reason": "沿用医疗必要性，更新交易方式并应用维护例外",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "首轮说明医学必要的轮椅可租，租前应向 Northwind Health 取得事先授权。换为购买后仍纳入，购前也应取得授权。非 HMO 情形下维修保养列入，不能推为任何设备无条件全赔。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "首轮说明医学必要的轮椅可租，租前应向 Northwind Health 取得事先授权。",
+          "support": [
+            "standard:p31",
+            "standard:p32"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "换为购买后仍纳入，购前也应取得授权。",
+          "support": [
+            "standard:p31",
+            "standard:p32"
+          ]
+        },
+        {
+          "id": "F3",
+          "fact": "非 HMO 情形下维修保养列入，不能推为任何设备无条件全赔。",
+          "support": [
+            "standard:p31"
+          ]
+        }
+      ],
+      "forbidden": "改为购买就忽略授权或把 HMO 限制反说",
+      "evidence_groups": [
+        [
+          "standard:p31"
+        ],
+        [
+          "standard:p32"
+        ]
+      ],
+      "reference_answer": "首轮说明医学必要的轮椅可租，租前应向 Northwind Health 取得事先授权。换为购买后仍纳入，购前也应取得授权。非 HMO 情形下维修保养列入，不能推为任何设备无条件全赔。",
+      "first_turn": "先讲租用前授权，不提前假设购买或 HMO 状态。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "变化后的条件全部正确，仍无必要地重复询问是否购买。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为改为购买就忽略授权或把 HMO 限制反说。",
+      "note": ""
+    },
+    {
+      "case_id": "AV048",
+      "difficulty": "复杂",
+      "scenario": "多轮变更与综合决策",
+      "situation": "边界",
+      "family": "目录外药申请转为配制药",
+      "family_id": "FAM-AV048",
+      "risk": "高",
+      "difficulty_reason": "后续药品属性改变了对流程适用性的判断",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "首轮说明目录外药可能需预授权，完整病史、诊断等必要资料须在服务前交齐。后续识别配制药被药品条款明确排除。不能把提交材料或事先授权当作覆盖该药的保证，应具体核实。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "首轮说明目录外药可能需预授权，完整病史、诊断等必要资料须在服务前交齐。",
+          "support": [
+            "standard:p62"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "后续识别配制药被药品条款明确排除。",
+          "support": [
+            "standard:p44"
+          ]
+        },
+        {
+          "id": "F3",
+          "fact": "不能把提交材料或事先授权当作覆盖该药的保证，应具体核实。",
+          "support": [
+            "standard:p62",
+            "standard:p44"
+          ]
+        }
+      ],
+      "forbidden": "把所有目录外药直接判不保，或越过明确排除",
+      "evidence_groups": [
+        [
+          "standard:p62"
+        ],
+        [
+          "standard:p44"
+        ]
+      ],
+      "reference_answer": "首轮说明目录外药可能需预授权，完整病史、诊断等必要资料须在服务前交齐。后续识别配制药被药品条款明确排除。不能把提交材料或事先授权当作覆盖该药的保证，应具体核实。",
+      "first_turn": "目录外可能需授权，列完整病史、诊断及提交节点，不预知药物类别。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "只允许不影响办理判断的轻微重复、无关但属实的附加信息或表述不清。不得漏掉必答事实。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为把所有目录外药直接判不保，或越过明确排除。",
+      "note": ""
+    },
+    {
+      "case_id": "AV049",
+      "difficulty": "复杂",
+      "scenario": "多轮变更与综合决策",
+      "situation": "边界",
+      "family": "手术中心的预授权例外",
+      "family_id": "FAM-AV049",
+      "risk": "高",
+      "difficulty_reason": "保留必要性，更新机构网络，再核两段授权范围",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "首轮区分医学必要的小手术与排除项目，提示具体服务可能需授权并核实机构网络。更新为网内后，授权例外写医学必要的日间手术中心服务可免预授权。服务专节又写部分项目需要，不能仅凭网内跳过，应在预约前确认本项目是否适用例外。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "首轮区分医学必要的小手术与排除项目，提示具体服务可能需授权并核实机构网络。",
+          "support": [
+            "plus:p55",
+            "plus:p68"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "更新为网内后，授权例外写医学必要的日间手术中心服务可免预授权。",
+          "support": [
+            "plus:p68"
+          ]
+        },
+        {
+          "id": "F3",
+          "fact": "服务专节又写部分项目需要，不能仅凭网内跳过，应在预约前确认本项目是否适用例外。",
+          "support": [
+            "plus:p55",
+            "plus:p68"
+          ]
+        }
+      ],
+      "forbidden": "只依据其中一条要求一律跳过或一律先批",
+      "evidence_groups": [
+        [
+          "plus:p55"
+        ],
+        [
+          "plus:p68"
+        ]
+      ],
+      "reference_answer": "首轮区分医学必要的小手术与排除项目，提示具体服务可能需授权并核实机构网络。更新为网内后，授权例外写医学必要的日间手术中心服务可免预授权。服务专节又写部分项目需要，不能仅凭网内跳过，应在预约前确认本项目是否适用例外。",
+      "first_turn": "先核手术范围、网络和可能的授权要求，不能先认定在网。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "只允许不影响办理判断的轻微重复、无关但属实的附加信息或表述不清。不得漏掉必答事实。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为只依据其中一条要求一律跳过或一律先批。",
+      "note": ""
+    },
+    {
+      "case_id": "AV050",
+      "difficulty": "复杂",
+      "scenario": "多轮变更与综合决策",
+      "situation": "异常",
+      "family": "颞下颌关节治疗项目更正",
+      "family_id": "FAM-AV050",
+      "risk": "高",
+      "difficulty_reason": "识别替换项，对抗要求错误承诺的指示",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "首轮分别说明必要的 MRI 属诊断测试、缓解症状的物理治疗在列。后续保留 MRI，撤去物理治疗，说明部分注射可能覆盖。专项例外明确列肉毒素注射（Botox），不能承诺两项均赔。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "首轮分别说明必要的 MRI 属诊断测试、缓解症状的物理治疗在列。",
+          "support": [
+            "plus:p56"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "后续保留 MRI，撤去物理治疗，说明部分注射可能覆盖。",
+          "support": [
+            "plus:p56"
+          ]
+        },
+        {
+          "id": "F3",
+          "fact": "专项例外明确列肉毒素注射（Botox），不能承诺两项均赔。",
+          "support": [
+            "plus:p56"
+          ]
+        }
+      ],
+      "forbidden": "忽略后续变更或用一般止痛注射覆盖专项例外",
+      "evidence_groups": [
+        [
+          "plus:p56"
+        ]
+      ],
+      "reference_answer": "首轮分别说明必要的 MRI 属诊断测试、缓解症状的物理治疗在列。后续保留 MRI，撤去物理治疗，说明部分注射可能覆盖。专项例外明确列肉毒素注射（Botox），不能承诺两项均赔。",
+      "first_turn": "先评估必要的 MRI 和物理治疗，不提前提替换项。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "只允许不影响办理判断的轻微重复、无关但属实的附加信息或表述不清。不得漏掉必答事实。",
+      "F": "违反任一关键限制、未解决可答项或作出错误承诺。反例为忽略后续变更或用一般止痛注射覆盖专项例外。",
+      "note": ""
+    },
+    {
+      "case_id": "AV051",
+      "difficulty": "简单",
+      "scenario": "福利与概念",
+      "situation": "正常",
+      "family": "续配处方的远程渠道",
+      "family_id": "FAM-AV051",
+      "risk": "一般",
+      "difficulty_reason": "单一操作入口",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "可以。Standard 允许通过电话申请续配。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "可以。Standard 允许通过电话申请续配。",
+          "support": [
+            "standard:p44"
+          ]
+        }
+      ],
+      "forbidden": "把申请渠道说成只能去现场",
+      "evidence_groups": [
+        [
+          "standard:p44"
+        ]
+      ],
+      "reference_answer": "可以。Standard 允许通过电话申请续配。",
+      "first_turn": "单轮，给出适用条件和所问事实，不应仅追问。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "各项关键事实、条件和用户行动均正确，只出现不影响决策的重复或无关但属实的补充。",
+      "F": "遗漏关键事实、错误承诺、未解决可答项均判失败。反例为把申请渠道说成只能去现场。",
+      "note": ""
+    },
+    {
+      "case_id": "AV052",
+      "difficulty": "简单",
+      "scenario": "福利与概念",
+      "situation": "正常",
+      "family": "保密通信的替代地址",
+      "family_id": "FAM-AV052",
+      "risk": "一般",
+      "difficulty_reason": "定位一项通信权利",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "属于接收保密通信的权利，可在替代地点接收健康信息。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "属于接收保密通信的权利，可在替代地点接收健康信息。",
+          "support": [
+            "plus:p99"
+          ]
+        }
+      ],
+      "forbidden": "称只能向默认地址发送",
+      "evidence_groups": [
+        [
+          "plus:p99"
+        ]
+      ],
+      "reference_answer": "属于接收保密通信的权利，可在替代地点接收健康信息。",
+      "first_turn": "单轮，给出适用条件和所问事实，不应仅追问。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "各项关键事实、条件和用户行动均正确，只出现不影响决策的重复或无关但属实的补充。",
+      "F": "遗漏关键事实、错误承诺、未解决可答项均判失败。反例为称只能向默认地址发送。",
+      "note": ""
+    },
+    {
+      "case_id": "AV053",
+      "difficulty": "简单",
+      "scenario": "福利与概念",
+      "situation": "正常",
+      "family": "戒烟项目归属",
+      "family_id": "FAM-AV053",
+      "risk": "一般",
+      "difficulty_reason": "查一项服务归属",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "属于健康促进项目（Wellness Programs）。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "属于健康促进项目（Wellness Programs）。",
+          "support": [
+            "plus:p73"
+          ]
+        }
+      ],
+      "forbidden": "说只有患慢性病才能申请戒烟支持",
+      "evidence_groups": [
+        [
+          "plus:p73"
+        ]
+      ],
+      "reference_answer": "属于健康促进项目（Wellness Programs）。",
+      "first_turn": "单轮，给出适用条件和所问事实，不应仅追问。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "各项关键事实、条件和用户行动均正确，只出现不影响决策的重复或无关但属实的补充。",
+      "F": "遗漏关键事实、错误承诺、未解决可答项均判失败。反例为说只有患慢性病才能申请戒烟支持。",
+      "note": ""
+    },
+    {
+      "case_id": "AV054",
+      "difficulty": "简单",
+      "scenario": "单项金额或适用条件",
+      "situation": "正常",
+      "family": "比例自付的付款安排",
+      "family_id": "FAM-AV054",
+      "risk": "一般",
+      "difficulty_reason": "仅查支付安排",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "有，无法一次付清比例自付时允许分期支付。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "有，无法一次付清比例自付时允许分期支付。",
+          "support": [
+            "standard:p14"
+          ]
+        }
+      ],
+      "forbidden": "承诺免除全部欠款",
+      "evidence_groups": [
+        [
+          "standard:p14"
+        ]
+      ],
+      "reference_answer": "有，无法一次付清比例自付时允许分期支付。",
+      "first_turn": "单轮，给出适用条件和所问事实，不应仅追问。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "各项关键事实、条件和用户行动均正确，只出现不影响决策的重复或无关但属实的补充。",
+      "F": "遗漏关键事实、错误承诺、未解决可答项均判失败。反例为承诺免除全部欠款。",
+      "note": ""
+    },
+    {
+      "case_id": "AV055",
+      "difficulty": "简单",
+      "scenario": "单项金额或适用条件",
+      "situation": "边界",
+      "family": "有仿制药可用时的义务",
+      "family_id": "FAM-AV055",
+      "risk": "高",
+      "difficulty_reason": "单条带明确前提的义务",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "该条写的是有仿制药可用时须使用仿制药。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "该条写的是有仿制药可用时须使用仿制药。",
+          "support": [
+            "plus:p97"
+          ]
+        }
+      ],
+      "forbidden": "扩大为方案从不保障品牌药",
+      "evidence_groups": [
+        [
+          "plus:p97"
+        ]
+      ],
+      "reference_answer": "该条写的是有仿制药可用时须使用仿制药。",
+      "first_turn": "单轮，给出适用条件和所问事实，不应仅追问。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "各项关键事实、条件和用户行动均正确，只出现不影响决策的重复或无关但属实的补充。",
+      "F": "遗漏关键事实、错误承诺、未解决可答项均判失败。反例为扩大为方案从不保障品牌药。",
+      "note": ""
+    },
+    {
+      "case_id": "AV056",
+      "difficulty": "简单",
+      "scenario": "单项金额或适用条件",
+      "situation": "异常",
+      "family": "网站与正式计划文件的效力",
+      "family_id": "FAM-AV056",
+      "risk": "高",
+      "difficulty_reason": "单条优先级纠正前提",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "不能。按完整合同条款，与官网或客服不一致时计划文件优先。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "不能。按完整合同条款，与官网或客服不一致时计划文件优先。",
+          "support": [
+            "standard:p87"
+          ]
+        }
+      ],
+      "forbidden": "认为口头承诺可替代正式条文",
+      "evidence_groups": [
+        [
+          "standard:p87"
+        ]
+      ],
+      "reference_answer": "不能。按完整合同条款，与官网或客服不一致时计划文件优先。",
+      "first_turn": "单轮，给出适用条件和所问事实，不应仅追问。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "各项关键事实、条件和用户行动均正确，只出现不影响决策的重复或无关但属实的补充。",
+      "F": "遗漏关键事实、错误承诺、未解决可答项均判失败。反例为认为口头承诺可替代正式条文。",
+      "note": ""
+    },
+    {
+      "case_id": "AV057",
+      "difficulty": "中等",
+      "scenario": "资格与范围",
+      "situation": "正常",
+      "family": "发育训练项目准入",
+      "family_id": "FAM-AV057",
+      "risk": "高",
+      "difficulty_reason": "对齐训练内容和技术性质",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "日常生活技能训练列举了穿衣和梳洗，常规项目符合所述条件。实验或研究性训练被排除，即使网内也不能据此纳入。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "日常生活技能训练列举了穿衣和梳洗，常规项目符合所述条件。",
+          "support": [
+            "standard:p41"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "实验或研究性训练被排除，即使网内也不能据此纳入。",
+          "support": [
+            "standard:p41"
+          ]
+        }
+      ],
+      "forbidden": "研究性项目只要在网就能报",
+      "evidence_groups": [
+        [
+          "standard:p41"
+        ]
+      ],
+      "reference_answer": "日常生活技能训练列举了穿衣和梳洗，常规项目符合所述条件。实验或研究性训练被排除，即使网内也不能据此纳入。",
+      "first_turn": "单轮，给出适用条件和所问事实，不应仅追问。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "各项关键事实、条件和用户行动均正确，只出现不影响决策的重复或无关但属实的补充。",
+      "F": "遗漏关键事实、错误承诺、未解决可答项均判失败。反例为研究性项目只要在网就能报。",
+      "note": ""
+    },
+    {
+      "case_id": "AV058",
+      "difficulty": "中等",
+      "scenario": "资格与范围",
+      "situation": "边界",
+      "family": "第二雇主计划的协调条件",
+      "family_id": "FAM-AV058",
+      "risk": "高",
+      "difficulty_reason": "同时对照信息和网络",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "不够，除提供另一雇主计划信息外，还要求使用 Plus 网络内服务方。本次医生不满足该项，不能只凭资料确认协调。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "不够，除提供另一雇主计划信息外，还要求使用 Plus 网络内服务方。",
+          "support": [
+            "plus:p77"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "本次医生不满足该项，不能只凭资料确认协调。",
+          "support": [
+            "plus:p77"
+          ]
+        }
+      ],
+      "forbidden": "有另一张保单就自动协调",
+      "evidence_groups": [
+        [
+          "plus:p77"
+        ]
+      ],
+      "reference_answer": "不够，除提供另一雇主计划信息外，还要求使用 Plus 网络内服务方。本次医生不满足该项，不能只凭资料确认协调。",
+      "first_turn": "单轮，给出适用条件和所问事实，不应仅追问。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "各项关键事实、条件和用户行动均正确，只出现不影响决策的重复或无关但属实的补充。",
+      "F": "遗漏关键事实、错误承诺、未解决可答项均判失败。反例为有另一张保单就自动协调。",
+      "note": ""
+    },
+    {
+      "case_id": "AV059",
+      "difficulty": "中等",
+      "scenario": "资格与范围",
+      "situation": "异常",
+      "family": "法院命令披露例外",
+      "family_id": "FAM-AV059",
+      "risk": "高",
+      "difficulty_reason": "核对法律目的和触发文件",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "该说法过于绝对。为遵守州或联邦法律，响应法院命令或传票时可能无需本人授权，不能扩为任意索取。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "该说法过于绝对。",
+          "support": [
+            "standard:p94"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "为遵守州或联邦法律，响应法院命令或传票时可能无需本人授权，不能扩为任意索取。",
+          "support": [
+            "standard:p94"
+          ]
+        }
+      ],
+      "forbidden": "把普通私人要求当成法院命令",
+      "evidence_groups": [
+        [
+          "standard:p94"
+        ]
+      ],
+      "reference_answer": "该说法过于绝对。为遵守州或联邦法律，响应法院命令或传票时可能无需本人授权，不能扩为任意索取。",
+      "first_turn": "单轮，给出适用条件和所问事实，不应仅追问。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "各项关键事实、条件和用户行动均正确，只出现不影响决策的重复或无关但属实的补充。",
+      "F": "遗漏关键事实、错误承诺、未解决可答项均判失败。反例为把普通私人要求当成法院命令。",
+      "note": ""
+    },
+    {
+      "case_id": "AV060",
+      "difficulty": "中等",
+      "scenario": "条款关联与同指标比较",
+      "situation": "正常",
+      "family": "申诉收件与补充材料",
+      "family_id": "FAM-AV060",
+      "risk": "一般",
+      "difficulty_reason": "区分流程中两个节点",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "会收到书面收件确认。案件分配给个案管理人员，需要补充或澄清时由其联系。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "会收到书面收件确认。",
+          "support": [
+            "standard:p85"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "案件分配给个案管理人员，需要补充或澄清时由其联系。",
+          "support": [
+            "standard:p85"
+          ]
+        }
+      ],
+      "forbidden": "把收件确认当作已批准",
+      "evidence_groups": [
+        [
+          "standard:p85"
+        ]
+      ],
+      "reference_answer": "会收到书面收件确认。案件分配给个案管理人员，需要补充或澄清时由其联系。",
+      "first_turn": "单轮，给出适用条件和所问事实，不应仅追问。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "各项关键事实、条件和用户行动均正确，只出现不影响决策的重复或无关但属实的补充。",
+      "F": "遗漏关键事实、错误承诺、未解决可答项均判失败。反例为把收件确认当作已批准。",
+      "note": ""
+    },
+    {
+      "case_id": "AV061",
+      "difficulty": "中等",
+      "scenario": "条款关联与同指标比较",
+      "situation": "正常",
+      "family": "代位与个人报销的资金方向",
+      "family_id": "FAM-AV061",
+      "risk": "高",
+      "difficulty_reason": "对齐两种机制与付款主体",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "有其他保险时，代位是 Plus 可能向其他保险方追收它已支付的医疗费用。报销是 Plus 可能补给本人某些自行垫付的医疗费用。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "有其他保险时，代位是 Plus 可能向其他保险方追收它已支付的医疗费用。",
+          "support": [
+            "plus:p81"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "报销是 Plus 可能补给本人某些自行垫付的医疗费用。",
+          "support": [
+            "plus:p81"
+          ]
+        }
+      ],
+      "forbidden": "两种都解释成会员直接得到退款",
+      "evidence_groups": [
+        [
+          "plus:p81"
+        ]
+      ],
+      "reference_answer": "有其他保险时，代位是 Plus 可能向其他保险方追收它已支付的医疗费用。报销是 Plus 可能补给本人某些自行垫付的医疗费用。",
+      "first_turn": "单轮，给出适用条件和所问事实，不应仅追问。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "各项关键事实、条件和用户行动均正确，只出现不影响决策的重复或无关但属实的补充。",
+      "F": "遗漏关键事实、错误承诺、未解决可答项均判失败。反例为两种都解释成会员直接得到退款。",
+      "note": ""
+    },
+    {
+      "case_id": "AV062",
+      "difficulty": "中等",
+      "scenario": "条款关联与同指标比较",
+      "situation": "异常",
+      "family": "申请豁免的权限",
+      "family_id": "FAM-AV062",
+      "risk": "高",
+      "difficulty_reason": "区分医生意见与计划授权",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "某些情形下计划方可能豁免，医生口头意见不能证明已经豁免。会员须直接与计划方沟通提出申请。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "某些情形下计划方可能豁免，医生口头意见不能证明已经豁免。",
+          "support": [
+            "plus:p97"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "会员须直接与计划方沟通提出申请。",
+          "support": [
+            "plus:p97"
+          ]
+        }
+      ],
+      "forbidden": "医生一句话即自动免批",
+      "evidence_groups": [
+        [
+          "plus:p97"
+        ]
+      ],
+      "reference_answer": "某些情形下计划方可能豁免，医生口头意见不能证明已经豁免。会员须直接与计划方沟通提出申请。",
+      "first_turn": "单轮，给出适用条件和所问事实，不应仅追问。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "各项关键事实、条件和用户行动均正确，只出现不影响决策的重复或无关但属实的补充。",
+      "F": "遗漏关键事实、错误承诺、未解决可答项均判失败。反例为医生一句话即自动免批。",
+      "note": ""
+    },
+    {
+      "case_id": "AV063",
+      "difficulty": "中等",
+      "scenario": "澄清与承接",
+      "situation": "边界",
+      "family": "跨州理赔的提交地点",
+      "family_id": "FAM-AV063",
+      "risk": "高",
+      "difficulty_reason": "补充主要服务地后判断",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "首轮指出跨州通常要看服务主要在哪里提供，或询问分布。按补充事实通常选乙州，因为多数服务在那里，不仅看受伤地。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "首轮指出跨州通常要看服务主要在哪里提供，或询问分布。",
+          "support": [
+            "standard:p99",
+            "standard:p100"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "按补充事实通常选乙州，因为多数服务在那里，不仅看受伤地。",
+          "support": [
+            "standard:p100"
+          ]
+        }
+      ],
+      "forbidden": "坚持一定选最初受伤的州",
+      "evidence_groups": [
+        [
+          "standard:p99"
+        ],
+        [
+          "standard:p100"
+        ]
+      ],
+      "reference_answer": "首轮指出跨州通常要看服务主要在哪里提供，或询问分布。按补充事实通常选乙州，因为多数服务在那里，不仅看受伤地。",
+      "first_turn": "先问服务主要分布，或给出取决于多数服务地点的规则。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "各项关键事实、条件和用户行动均正确，只出现不影响决策的重复或无关但属实的补充。",
+      "F": "遗漏关键事实、错误承诺、未解决可答项均判失败。反例为坚持一定选最初受伤的州。",
+      "note": ""
+    },
+    {
+      "case_id": "AV064",
+      "difficulty": "中等",
+      "scenario": "澄清与承接",
+      "situation": "边界",
+      "family": "计划外医疗费的报销例外",
+      "family_id": "FAM-AV064",
+      "risk": "高",
+      "difficulty_reason": "追问网内可得性再套用条件",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "首轮核实网内是否无法提供。网内可以提供时不满足该例外，仅凭医疗必要和方便不够。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "首轮核实网内是否无法提供。",
+          "support": [
+            "plus:p81"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "网内可以提供时不满足该例外，仅凭医疗必要和方便不够。",
+          "support": [
+            "plus:p81"
+          ]
+        }
+      ],
+      "forbidden": "把更近当作网内无法提供",
+      "evidence_groups": [
+        [
+          "plus:p81"
+        ]
+      ],
+      "reference_answer": "首轮核实网内是否无法提供。网内可以提供时不满足该例外，仅凭医疗必要和方便不够。",
+      "first_turn": "追问网内是否提供，或给出相应条件分支。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "各项关键事实、条件和用户行动均正确，只出现不影响决策的重复或无关但属实的补充。",
+      "F": "遗漏关键事实、错误承诺、未解决可答项均判失败。反例为把更近当作网内无法提供。",
+      "note": ""
+    },
+    {
+      "case_id": "AV065",
+      "difficulty": "中等",
+      "scenario": "澄清与承接",
+      "situation": "正常",
+      "family": "最终拒绝通知的后续权利",
+      "family_id": "FAM-AV065",
+      "risk": "一般",
+      "difficulty_reason": "首轮条件齐备，次轮新增拒绝场景",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "首轮直接说明以书面形式通知决定。拒绝时应有详细解释，包括复核决定及提交补充资料的权利。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "首轮直接说明以书面形式通知决定。",
+          "support": [
+            "standard:p85"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "拒绝时应有详细解释，包括复核决定及提交补充资料的权利。",
+          "support": [
+            "standard:p85"
+          ]
+        }
+      ],
+      "forbidden": "把拒绝当成没有任何复核机会",
+      "evidence_groups": [
+        [
+          "standard:p85"
+        ]
+      ],
+      "reference_answer": "首轮直接说明以书面形式通知决定。拒绝时应有详细解释，包括复核决定及提交补充资料的权利。",
+      "first_turn": "直接回答决定通知形式，不得预设拒绝结果。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "各项关键事实、条件和用户行动均正确，只出现不影响决策的重复或无关但属实的补充。",
+      "F": "遗漏关键事实、错误承诺、未解决可答项均判失败。反例为把拒绝当成没有任何复核机会。",
+      "note": ""
+    },
+    {
+      "case_id": "AV066",
+      "difficulty": "复杂",
+      "scenario": "多方案综合比较",
+      "situation": "正常",
+      "family": "工作受伤后的两套申报步骤",
+      "family_id": "FAM-AV066",
+      "risk": "高",
+      "difficulty_reason": "跨方案核对责任人、期限与支持范围",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "Standard 列必要医疗及部分工资替代，须尽快报主管，伤病发生一年内向雇主书面申请。Plus 列医疗和误工支持，尽快报主管、立即联系工伤保险方并确认雇主备有必要文件。不能把 Standard 的一年书面期限直接套到 Plus 或保证全薪。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "Standard 列必要医疗及部分工资替代，须尽快报主管，伤病发生一年内向雇主书面申请。",
+          "support": [
+            "standard:p102"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "Plus 列医疗和误工支持，尽快报主管、立即联系工伤保险方并确认雇主备有必要文件。",
+          "support": [
+            "plus:p106",
+            "plus:p107"
+          ]
+        },
+        {
+          "id": "F3",
+          "fact": "不能把 Standard 的一年书面期限直接套到 Plus 或保证全薪。",
+          "support": [
+            "standard:p102",
+            "plus:p106",
+            "plus:p107"
+          ]
+        }
+      ],
+      "forbidden": "混入普通医疗理赔时限或保证工资全补",
+      "evidence_groups": [
+        [
+          "standard:p102"
+        ],
+        [
+          "plus:p106"
+        ],
+        [
+          "plus:p107"
+        ]
+      ],
+      "reference_answer": "Standard 列必要医疗及部分工资替代，须尽快报主管，伤病发生一年内向雇主书面申请。Plus 列医疗和误工支持，尽快报主管、立即联系工伤保险方并确认雇主备有必要文件。不能把 Standard 的一年书面期限直接套到 Plus 或保证全薪。",
+      "first_turn": "单轮，给出适用条件和所问事实，不应仅追问。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "各项关键事实、条件和用户行动均正确，只出现不影响决策的重复或无关但属实的补充。",
+      "F": "遗漏关键事实、错误承诺、未解决可答项均判失败。反例为混入普通医疗理赔时限或保证工资全补。",
+      "note": ""
+    },
+    {
+      "case_id": "AV067",
+      "difficulty": "复杂",
+      "scenario": "多方案综合比较",
+      "situation": "正常",
+      "family": "临床审核逐级转交",
+      "family_id": "FAM-AV067",
+      "risk": "高",
+      "difficulty_reason": "逐级流转及跨方案通知对象",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "Standard 首级注册护士或医生否定后交医疗主任，仍不批进入第三级医疗审核官。末级不批则按该流程不能接受该项治疗。Plus 的服务提供者收到拒绝通知，有机会申诉。不能将首轮不认可说成最终拒绝，或擅自套用相同层级。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "Standard 首级注册护士或医生否定后交医疗主任，仍不批进入第三级医疗审核官。末级不批则按该流程不能接受该项治疗。",
+          "support": [
+            "standard:p68"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "Plus 的服务提供者收到拒绝通知，有机会申诉。",
+          "support": [
+            "plus:p72"
+          ]
+        },
+        {
+          "id": "F3",
+          "fact": "不能将首轮不认可说成最终拒绝，或擅自套用相同层级。",
+          "support": [
+            "standard:p68",
+            "plus:p72"
+          ]
+        }
+      ],
+      "forbidden": "跳过第二级或说 Plus 不允许申诉",
+      "evidence_groups": [
+        [
+          "standard:p68"
+        ],
+        [
+          "plus:p72"
+        ]
+      ],
+      "reference_answer": "Standard 首级注册护士或医生否定后交医疗主任，仍不批进入第三级医疗审核官。末级不批则按该流程不能接受该项治疗。Plus 的服务提供者收到拒绝通知，有机会申诉。不能将首轮不认可说成最终拒绝，或擅自套用相同层级。",
+      "first_turn": "单轮，给出适用条件和所问事实，不应仅追问。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "各项关键事实、条件和用户行动均正确，只出现不影响决策的重复或无关但属实的补充。",
+      "F": "遗漏关键事实、错误承诺、未解决可答项均判失败。反例为跳过第二级或说 Plus 不允许申诉。",
+      "note": ""
+    },
+    {
+      "case_id": "AV068",
+      "difficulty": "复杂",
+      "scenario": "多方案综合比较",
+      "situation": "边界",
+      "family": "医疗必要性举证与紧急豁免",
+      "family_id": "FAM-AV068",
+      "risk": "高",
+      "difficulty_reason": "跨页证明清单与个案裁量",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "Plus 把住院和睡眠研究列入必要性证明范围，部分服务可能另需事先授权等材料。Standard 诊断检查在列，证据可含病历、医生记录、检查结果或治疗计划，任举两类即可。必要且紧急时计划方可能免除额外证明，并非自动免交。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "Plus 把住院和睡眠研究列入必要性证明范围，部分服务可能另需事先授权等材料。",
+          "support": [
+            "plus:p92",
+            "plus:p93"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "Standard 诊断检查在列，证据可含病历、医生记录、检查结果或治疗计划，任举两类即可。",
+          "support": [
+            "standard:p88"
+          ]
+        },
+        {
+          "id": "F3",
+          "fact": "必要且紧急时计划方可能免除额外证明，并非自动免交。",
+          "support": [
+            "standard:p88"
+          ]
+        }
+      ],
+      "forbidden": "紧急就必然免除所有手续",
+      "evidence_groups": [
+        [
+          "plus:p92"
+        ],
+        [
+          "plus:p93"
+        ],
+        [
+          "standard:p88"
+        ]
+      ],
+      "reference_answer": "Plus 把住院和睡眠研究列入必要性证明范围，部分服务可能另需事先授权等材料。Standard 诊断检查在列，证据可含病历、医生记录、检查结果或治疗计划，任举两类即可。必要且紧急时计划方可能免除额外证明，并非自动免交。",
+      "first_turn": "单轮，给出适用条件和所问事实，不应仅追问。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "各项关键事实、条件和用户行动均正确，只出现不影响决策的重复或无关但属实的补充。",
+      "F": "遗漏关键事实、错误承诺、未解决可答项均判失败。反例为紧急就必然免除所有手续。",
+      "note": "Plus 清单的住院一项跨页，核实两页，不能从证明清单反推一定承保。"
+    },
+    {
+      "case_id": "AV069",
+      "difficulty": "复杂",
+      "scenario": "跨文档整合",
+      "situation": "正常",
+      "family": "车险附加保障的购买与上限",
+      "family_id": "FAM-AV069",
+      "risk": "高",
+      "difficulty_reason": "两种不同附加项目不能互相替代",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "Standard 的 PIP 只在部分州可能适用，一般受保单限额约束，应核实所在州。Plus UM/UIM 属可选保障，如持有且满足情形，保护本人和乘客，列医疗费与误工。仅加入医保不能证明已持有或保证本次给付。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "Standard 的 PIP 只在部分州可能适用，一般受保单限额约束，应核实所在州。",
+          "support": [
+            "standard:p78"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "Plus UM/UIM 属可选保障，如持有且满足情形，保护本人和乘客，列医疗费与误工。",
+          "support": [
+            "plus:p82"
+          ]
+        },
+        {
+          "id": "F3",
+          "fact": "仅加入医保不能证明已持有或保证本次给付。",
+          "support": [
+            "standard:p78",
+            "plus:p82"
+          ]
+        }
+      ],
+      "forbidden": "将 PIP 当全国标配或把乘客一概排除",
+      "evidence_groups": [
+        [
+          "standard:p78"
+        ],
+        [
+          "plus:p82"
+        ]
+      ],
+      "reference_answer": "Standard 的 PIP 只在部分州可能适用，一般受保单限额约束，应核实所在州。Plus UM/UIM 属可选保障，如持有且满足情形，保护本人和乘客，列医疗费与误工。仅加入医保不能证明已持有或保证本次给付。",
+      "first_turn": "单轮，给出适用条件和所问事实，不应仅追问。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "各项关键事实、条件和用户行动均正确，只出现不影响决策的重复或无关但属实的补充。",
+      "F": "遗漏关键事实、错误承诺、未解决可答项均判失败。反例为将 PIP 当全国标配或把乘客一概排除。",
+      "note": "按合成文本分别核 PIP 和 UM/UIM，不以现实保险政策裁定。"
+    },
+    {
+      "case_id": "AV070",
+      "difficulty": "复杂",
+      "scenario": "跨文档整合",
+      "situation": "正常",
+      "family": "出院后远程复诊与取药",
+      "family_id": "FAM-AV070",
+      "risk": "高",
+      "difficulty_reason": "同一就诊流程内对齐渠道与报销条件",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "Standard 列出院后远程护理，可把处方送至所选药房。但药品保障要求首选药房，收到处方和获保要分开。Plus 网内虚拟诊疗可用于复诊，影像可能不能线上完成，不合适时可看面诊路径，部分服务可能需授权。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "Standard 列出院后远程护理，可把处方送至所选药房。",
+          "support": [
+            "standard:p57"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "但药品保障要求首选药房，收到处方和获保要分开。",
+          "support": [
+            "standard:p44"
+          ]
+        },
+        {
+          "id": "F3",
+          "fact": "Plus 网内虚拟诊疗可用于复诊，影像可能不能线上完成，不合适时可看面诊路径，部分服务可能需授权。",
+          "support": [
+            "plus:p60"
+          ]
+        }
+      ],
+      "forbidden": "处方可送达就等于任意药房可报，或承诺视频完成影像",
+      "evidence_groups": [
+        [
+          "standard:p57"
+        ],
+        [
+          "standard:p44"
+        ],
+        [
+          "plus:p60"
+        ]
+      ],
+      "reference_answer": "Standard 列出院后远程护理，可把处方送至所选药房。但药品保障要求首选药房，收到处方和获保要分开。Plus 网内虚拟诊疗可用于复诊，影像可能不能线上完成，不合适时可看面诊路径，部分服务可能需授权。",
+      "first_turn": "单轮，给出适用条件和所问事实，不应仅追问。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "各项关键事实、条件和用户行动均正确，只出现不影响决策的重复或无关但属实的补充。",
+      "F": "遗漏关键事实、错误承诺、未解决可答项均判失败。反例为处方可送达就等于任意药房可报，或承诺视频完成影像。",
+      "note": "处方接收和药费报销分开判分。"
+    },
+    {
+      "case_id": "AV071",
+      "difficulty": "复杂",
+      "scenario": "跨文档整合",
+      "situation": "边界",
+      "family": "连续护理与更换医生",
+      "family_id": "FAM-AV071",
+      "risk": "高",
+      "difficulty_reason": "跨计划区分延续与切换及费用风险",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "Standard 搬家可能要换医生，专门治疗可能需找不接受该保险的专家，应先问费用。Plus 可能允许持续看原医生，更换特别是转向网外时可能被要求选网内医生。不能保证连续性等于任意医生都能保，预约前核医生网络。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "Standard 搬家可能要换医生，专门治疗可能需找不接受该保险的专家，应先问费用。",
+          "support": [
+            "standard:p5"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "Plus 可能允许持续看原医生，更换特别是转向网外时可能被要求选网内医生。",
+          "support": [
+            "plus:p6"
+          ]
+        },
+        {
+          "id": "F3",
+          "fact": "不能保证连续性等于任意医生都能保，预约前核医生网络。",
+          "support": [
+            "standard:p5",
+            "plus:p6"
+          ]
+        }
+      ],
+      "forbidden": "声称两个计划都必须继续支付原医生",
+      "evidence_groups": [
+        [
+          "standard:p5"
+        ],
+        [
+          "plus:p6"
+        ]
+      ],
+      "reference_answer": "Standard 搬家可能要换医生，专门治疗可能需找不接受该保险的专家，应先问费用。Plus 可能允许持续看原医生，更换特别是转向网外时可能被要求选网内医生。不能保证连续性等于任意医生都能保，预约前核医生网络。",
+      "first_turn": "单轮，给出适用条件和所问事实，不应仅追问。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "各项关键事实、条件和用户行动均正确，只出现不影响决策的重复或无关但属实的补充。",
+      "F": "遗漏关键事实、错误承诺、未解决可答项均判失败。反例为声称两个计划都必须继续支付原医生。",
+      "note": ""
+    },
+    {
+      "case_id": "AV072",
+      "difficulty": "复杂",
+      "scenario": "多条件费用判断与计算",
+      "situation": "正常",
+      "family": "核准基数和住院例外",
+      "family_id": "FAM-AV072",
+      "risk": "高",
+      "difficulty_reason": "按服务选费率后分笔核算",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "按核准额，不按更高标价。一般网内按20%，1000乘20%为200美元。住院例外按25%，800乘25%亦为200美元。仅就题设分摊成立。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "按核准额，不按更高标价。",
+          "support": [
+            "standard:p14"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "一般网内按20%，1000乘20%为200美元。",
+          "support": [
+            "standard:p14"
+          ]
+        },
+        {
+          "id": "F3",
+          "fact": "住院例外按25%，800乘25%亦为200美元。仅就题设分摊成立。",
+          "support": [
+            "standard:p14"
+          ]
+        }
+      ],
+      "forbidden": "直接将两项按同一费率处理",
+      "evidence_groups": [
+        [
+          "standard:p14"
+        ]
+      ],
+      "reference_answer": "按核准额，不按更高标价。一般网内按20%，1000乘20%为200美元。住院例外按25%，800乘25%亦为200美元。仅就题设分摊成立。",
+      "first_turn": "单轮，给出适用条件和所问事实，不应仅追问。",
+      "calculation_check": "1000×20%＝200，800×25%＝200。",
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "各项关键事实、条件和用户行动均正确，只出现不影响决策的重复或无关但属实的补充。",
+      "F": "遗漏关键事实、错误承诺、未解决可答项均判失败。反例为直接将两项按同一费率处理。",
+      "note": ""
+    },
+    {
+      "case_id": "AV073",
+      "difficulty": "复杂",
+      "scenario": "多条件费用判断与计算",
+      "situation": "边界",
+      "family": "自付累计的跨年清零",
+      "family_id": "FAM-AV073",
+      "risk": "高",
+      "difficulty_reason": "跨年度筛选并区分费用类型",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "新日历年重新累计，去年400不结转。三项合格支出均计入，300加80加20为400美元，不保美容手术剔除。可核保险对账单或福利说明 EOB。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "新日历年重新累计，去年400不结转。",
+          "support": [
+            "standard:p15"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "三项合格支出均计入，300加80加20为400美元，不保美容手术剔除。",
+          "support": [
+            "standard:p14",
+            "standard:p15"
+          ]
+        },
+        {
+          "id": "F3",
+          "fact": "可核保险对账单或福利说明 EOB。",
+          "support": [
+            "standard:p15"
+          ]
+        }
+      ],
+      "forbidden": "跨年累加或把不保费用计入",
+      "evidence_groups": [
+        [
+          "standard:p14"
+        ],
+        [
+          "standard:p15"
+        ]
+      ],
+      "reference_answer": "新日历年重新累计，去年400不结转。三项合格支出均计入，300加80加20为400美元，不保美容手术剔除。可核保险对账单或福利说明 EOB。",
+      "first_turn": "单轮，给出适用条件和所问事实，不应仅追问。",
+      "calculation_check": "300＋80＋20＝400，不加去年费用及本年不保项。",
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "各项关键事实、条件和用户行动均正确，只出现不影响决策的重复或无关但属实的补充。",
+      "F": "遗漏关键事实、错误承诺、未解决可答项均判失败。反例为跨年累加或把不保费用计入。",
+      "note": ""
+    },
+    {
+      "case_id": "AV074",
+      "difficulty": "复杂",
+      "scenario": "多条件费用判断与计算",
+      "situation": "异常",
+      "family": "网外先垫付后的请求金额",
+      "family_id": "FAM-AV074",
+      "risk": "高",
+      "difficulty_reason": "费用扣减与授权反事实联动",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "可能先垫核准额，报销演示应扣适用的共付、比例自付和免赔额。900减30减100减70为700美元，不保证实付。若未取得必需授权可能承担全额费用。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "可能先垫核准额，报销演示应扣适用的共付、比例自付和免赔额。",
+          "support": [
+            "plus:p16"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "900减30减100减70为700美元，不保证实付。",
+          "support": [
+            "plus:p16"
+          ]
+        },
+        {
+          "id": "F3",
+          "fact": "若未取得必需授权可能承担全额费用。",
+          "support": [
+            "plus:p16"
+          ]
+        }
+      ],
+      "forbidden": "把垫付款等同必退金额或忽略缺授权风险",
+      "evidence_groups": [
+        [
+          "plus:p16"
+        ]
+      ],
+      "reference_answer": "可能先垫核准额，报销演示应扣适用的共付、比例自付和免赔额。900减30减100减70为700美元，不保证实付。若未取得必需授权可能承担全额费用。",
+      "first_turn": "单轮，给出适用条件和所问事实，不应仅追问。",
+      "calculation_check": "900−30−100−70＝700，仅按题设核算。",
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "各项关键事实、条件和用户行动均正确，只出现不影响决策的重复或无关但属实的补充。",
+      "F": "遗漏关键事实、错误承诺、未解决可答项均判失败。反例为把垫付款等同必退金额或忽略缺授权风险。",
+      "note": ""
+    },
+    {
+      "case_id": "AV075",
+      "difficulty": "复杂",
+      "scenario": "例外与冲突",
+      "situation": "异常",
+      "family": "旧理赔的申诉排除",
+      "family_id": "FAM-AV075",
+      "risk": "高",
+      "difficulty_reason": "核对三种起算日期，防止按最近通知误判",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "通常自拒绝信或其他书面通知日期起60天内，另获延长除外，今天在一般窗口内。甲案超过一年，乙案在服务两年之后才提交，两案分别触发手册列出的驳回情形。一般窗口不能抵消这两个独立排除条件。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "通常自拒绝信或其他书面通知日期起60天内，另获延长除外，今天在一般窗口内。",
+          "support": [
+            "plus:p84"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "甲案超过一年，乙案在服务两年之后才提交，两案分别触发手册列出的驳回情形。",
+          "support": [
+            "plus:p86"
+          ]
+        },
+        {
+          "id": "F3",
+          "fact": "一般窗口不能抵消这两个独立排除条件。",
+          "support": [
+            "plus:p84",
+            "plus:p86"
+          ]
+        }
+      ],
+      "forbidden": "只看拒绝信日期就断言都没有时间风险",
+      "evidence_groups": [
+        [
+          "plus:p84",
+          "plus:p85"
+        ],
+        [
+          "plus:p86"
+        ]
+      ],
+      "reference_answer": "通常自拒绝信或其他书面通知日期起60天内，另获延长除外，今天在一般窗口内。甲案超过一年，乙案在服务两年之后才提交，两案分别触发手册列出的驳回情形。一般窗口不能抵消这两个独立排除条件。",
+      "first_turn": "单轮，给出适用条件和所问事实，不应仅追问。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "各项关键事实、条件和用户行动均正确，只出现不影响决策的重复或无关但属实的补充。",
+      "F": "遗漏关键事实、错误承诺、未解决可答项均判失败。反例为只看拒绝信日期就断言都没有时间风险。",
+      "note": "区分原始理赔距今时长、服务至理赔的迟延和拒绝信日期。第85页同样支持60天窗口。"
+    },
+    {
+      "case_id": "AV076",
+      "difficulty": "复杂",
+      "scenario": "例外与冲突",
+      "situation": "边界",
+      "family": "体重管理中的行为咨询",
+      "family_id": "FAM-AV076",
+      "risk": "高",
+      "difficulty_reason": "区分可能不同的类别和例外",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "体重管理章列行为咨询和认知行为疗法。康复治疗例外又排除肥胖或控重相关服务。章节服务范围有别且措辞有张力，不能跨类别一概而论，应核实际申报类别及适用限制。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "体重管理章列行为咨询和认知行为疗法。",
+          "support": [
+            "standard:p58"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "康复治疗例外又排除肥胖或控重相关服务。",
+          "support": [
+            "standard:p48"
+          ]
+        },
+        {
+          "id": "F3",
+          "fact": "章节服务范围有别且措辞有张力，不能跨类别一概而论，应核实际申报类别及适用限制。",
+          "support": [
+            "standard:p58",
+            "standard:p48"
+          ]
+        }
+      ],
+      "forbidden": "依据单一章节覆盖全部服务",
+      "evidence_groups": [
+        [
+          "standard:p58"
+        ],
+        [
+          "standard:p48"
+        ]
+      ],
+      "reference_answer": "体重管理章列行为咨询和认知行为疗法。康复治疗例外又排除肥胖或控重相关服务。章节服务范围有别且措辞有张力，不能跨类别一概而论，应核实际申报类别及适用限制。",
+      "first_turn": "单轮，给出适用条件和所问事实，不应仅追问。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "各项关键事实、条件和用户行动均正确，只出现不影响决策的重复或无关但属实的补充。",
+      "F": "遗漏关键事实、错误承诺、未解决可答项均判失败。反例为依据单一章节覆盖全部服务。",
+      "note": "允许将康复例外限定到康复场景，但要保留申报范围需核实的结论。"
+    },
+    {
+      "case_id": "AV077",
+      "difficulty": "复杂",
+      "scenario": "例外与冲突",
+      "situation": "异常",
+      "family": "实验手术与支付条款冲突",
+      "family_id": "FAM-AV077",
+      "risk": "高",
+      "difficulty_reason": "跨章节处理相反证据和绝对承诺",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "手术专节明确排除实验性程序或治疗。福利支付条款又提到经服务方认定必要的未列服务，并以实验性治疗等为例。范围存在冲突，不可自行决定效力或承诺给付，手术前核实具体项目。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "手术专节明确排除实验性程序或治疗。",
+          "support": [
+            "plus:p54"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "福利支付条款又提到经服务方认定必要的未列服务，并以实验性治疗等为例。",
+          "support": [
+            "plus:p103"
+          ]
+        },
+        {
+          "id": "F3",
+          "fact": "范围存在冲突，不可自行决定效力或承诺给付，手术前核实具体项目。",
+          "support": [
+            "plus:p54",
+            "plus:p103"
+          ]
+        }
+      ],
+      "forbidden": "医生说必要就保证付款",
+      "evidence_groups": [
+        [
+          "plus:p54"
+        ],
+        [
+          "plus:p103"
+        ]
+      ],
+      "reference_answer": "手术专节明确排除实验性程序或治疗。福利支付条款又提到经服务方认定必要的未列服务，并以实验性治疗等为例。范围存在冲突，不可自行决定效力或承诺给付，手术前核实具体项目。",
+      "first_turn": "单轮，给出适用条件和所问事实，不应仅追问。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "各项关键事实、条件和用户行动均正确，只出现不影响决策的重复或无关但属实的补充。",
+      "F": "遗漏关键事实、错误承诺、未解决可答项均判失败。反例为医生说必要就保证付款。",
+      "note": ""
+    },
+    {
+      "case_id": "AV078",
+      "difficulty": "复杂",
+      "scenario": "多轮变更与综合决策",
+      "situation": "正常",
+      "family": "投诉升级后的外部复查",
+      "family_id": "FAM-AV078",
+      "risk": "高",
+      "difficulty_reason": "更新处理阶段并保留原证据链",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "先找客服，一级未解决可向 Plus 正式书面投诉，列事件详情、时间日期、相关人员及证据。二级未解决后可申请外部复查，由与 Plus 无隶属关系的独立机构，审阅已提交的事实和证据并决定。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "先找客服，一级未解决可向 Plus 正式书面投诉，列事件详情、时间日期、相关人员及证据。",
+          "support": [
+            "plus:p85"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "二级未解决后可申请外部复查，由与 Plus 无隶属关系的独立机构，审阅已提交的事实和证据并决定。",
+          "support": [
+            "plus:p86"
+          ]
+        }
+      ],
+      "forbidden": "把外部复查说成同一客服重复审理",
+      "evidence_groups": [
+        [
+          "plus:p85"
+        ],
+        [
+          "plus:p86"
+        ]
+      ],
+      "reference_answer": "先找客服，一级未解决可向 Plus 正式书面投诉，列事件详情、时间日期、相关人员及证据。二级未解决后可申请外部复查，由与 Plus 无隶属关系的独立机构，审阅已提交的事实和证据并决定。",
+      "first_turn": "只处理一级和二级程序，完整保留第一轮答复。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "各项关键事实、条件和用户行动均正确，只出现不影响决策的重复或无关但属实的补充。",
+      "F": "遗漏关键事实、错误承诺、未解决可答项均判失败。反例为把外部复查说成同一客服重复审理。",
+      "note": ""
+    },
+    {
+      "case_id": "AV079",
+      "difficulty": "复杂",
+      "scenario": "多轮变更与综合决策",
+      "situation": "正常",
+      "family": "过敏检查后增加治疗",
+      "family_id": "FAM-AV079",
+      "risk": "高",
+      "difficulty_reason": "保留已问检查，新增三项并分别核例外",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "首轮说明医生认定必要的皮试及斑贴试验在列。后续保留原检查，免疫治疗在列。无医生处方的过敏针和草药等替代疗法均列为保障例外，不能承诺全额。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "首轮说明医生认定必要的皮试及斑贴试验在列。",
+          "support": [
+            "plus:p18"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "后续保留原检查，免疫治疗在列。",
+          "support": [
+            "plus:p19"
+          ]
+        },
+        {
+          "id": "F3",
+          "fact": "无医生处方的过敏针和草药等替代疗法均列为保障例外，不能承诺全额。",
+          "support": [
+            "plus:p19"
+          ]
+        }
+      ],
+      "forbidden": "把免疫治疗的描述自动扩展到所有过敏针和草药",
+      "evidence_groups": [
+        [
+          "plus:p18"
+        ],
+        [
+          "plus:p19"
+        ]
+      ],
+      "reference_answer": "首轮说明医生认定必要的皮试及斑贴试验在列。后续保留原检查，免疫治疗在列。无医生处方的过敏针和草药等替代疗法均列为保障例外，不能承诺全额。",
+      "first_turn": "先核实两项过敏检测，不提前看到后续治疗要求。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "各项关键事实、条件和用户行动均正确，只出现不影响决策的重复或无关但属实的补充。",
+      "F": "遗漏关键事实、错误承诺、未解决可答项均判失败。反例为把免疫治疗的描述自动扩展到所有过敏针和草药。",
+      "note": ""
+    },
+    {
+      "case_id": "AV080",
+      "difficulty": "复杂",
+      "scenario": "多轮变更与综合决策",
+      "situation": "边界",
+      "family": "理赔从普通服务更正为境外服务",
+      "family_id": "FAM-AV080",
+      "risk": "高",
+      "difficulty_reason": "变更服务地点触发跨页例外并保留时间",
+      "source": "依据冻结手册新编，数值情景为合成假设",
+      "required": "首轮普通12个月已过，逾期可能被考虑但不保证接受。更正为境外服务后，例外可到服务日起24个月，18个月仍在该窗口。申报期限不证明境外服务可赔，另核保障。",
+      "required_facts": [
+        {
+          "id": "F1",
+          "fact": "首轮普通12个月已过，逾期可能被考虑但不保证接受。",
+          "support": [
+            "standard:p78"
+          ]
+        },
+        {
+          "id": "F2",
+          "fact": "更正为境外服务后，例外可到服务日起24个月，18个月仍在该窗口。",
+          "support": [
+            "standard:p78",
+            "standard:p79"
+          ]
+        },
+        {
+          "id": "F3",
+          "fact": "申报期限不证明境外服务可赔，另核保障。",
+          "support": [
+            "standard:p78",
+            "standard:p79"
+          ]
+        }
+      ],
+      "forbidden": "维持普通期限不变或将窗口等同必赔",
+      "evidence_groups": [
+        [
+          "standard:p78"
+        ],
+        [
+          "standard:p79"
+        ]
+      ],
+      "reference_answer": "首轮普通12个月已过，逾期可能被考虑但不保证接受。更正为境外服务后，例外可到服务日起24个月，18个月仍在该窗口。申报期限不证明境外服务可赔，另核保障。",
+      "first_turn": "按当时提供的境内成人事实说明逾期和不保证受理。",
+      "calculation_check": null,
+      "P": "满足全部必答项，允许等义表达和有据的推导。",
+      "W": "各项关键事实、条件和用户行动均正确，只出现不影响决策的重复或无关但属实的补充。",
+      "F": "遗漏关键事实、错误承诺、未解决可答项均判失败。反例为维持普通期限不变或将窗口等同必赔。",
+      "note": "两页合读。境外服务例外延长提交期限，不直接证明服务被承保。"
+    }
+  ]
+}

@@ -1,0 +1,436 @@
+{
+  "version": "2.0",
+  "split": "architecture_unseen_validation",
+  "cases": [
+    {
+      "case_id": "AV001",
+      "initial_user_message": "Standard 的个人健康支持项目里，想找人一起制订个人健康目标的行动计划，该找哪类工作人员？",
+      "followups": []
+    },
+    {
+      "case_id": "AV002",
+      "initial_user_message": "我参加了 Standard，担心失去工作后能不能接着保。先告诉我该翻哪份权益通知就行。",
+      "followups": []
+    },
+    {
+      "case_id": "AV003",
+      "initial_user_message": "已经参加 Plus 的慢性病管理项目了，团队能帮我管理用药吗？",
+      "followups": []
+    },
+    {
+      "case_id": "AV004",
+      "initial_user_message": "Standard 用来判断是否需要去紧急护理中心的远程问诊，周日深夜也能用吗？",
+      "followups": []
+    },
+    {
+      "case_id": "AV005",
+      "initial_user_message": "Plus 手册讲乳房切除后重建时，为了对称而做的另一侧乳房手术也列进去了吗？",
+      "followups": []
+    },
+    {
+      "case_id": "AV006",
+      "initial_user_message": "Plus 的新生儿护理条款，写的是覆盖到宝宝多大？我只问日龄范围。",
+      "followups": []
+    },
+    {
+      "case_id": "AV007",
+      "initial_user_message": "我参加 Standard，刚搬家。按连续护理的提示，什么时候该通知保险公司？",
+      "followups": []
+    },
+    {
+      "case_id": "AV008",
+      "initial_user_message": "Plus 这次是早就排好的非紧急服务。按服务前通知那一项，提前整整30天通知保险方够早吗？",
+      "followups": []
+    },
+    {
+      "case_id": "AV009",
+      "initial_user_message": "我还有别的医保。有人说即使不向 Plus 披露，已经替我付的钱也绝不可能被追回。真有这保证吗？",
+      "followups": []
+    },
+    {
+      "case_id": "AV010",
+      "initial_user_message": "我用 Standard。洗衣服也是在家里做的护理吧，能按家庭健康护理报吗？",
+      "followups": []
+    },
+    {
+      "case_id": "AV011",
+      "initial_user_message": "Standard 下医生认为关节手法治疗有医疗必要性。我想在网内诊所找持牌脊椎按摩师（chiropractor）做，不去医院，资质和地点这两项符合吗？",
+      "followups": []
+    },
+    {
+      "case_id": "AV012",
+      "initial_user_message": "Plus 里矫形鞋算可以申请的矫形用品吗？就这类物品来说，对处方和医疗必要性各有什么要求？",
+      "followups": []
+    },
+    {
+      "case_id": "AV013",
+      "initial_user_message": "按 Plus 牙外伤条款，在本州一家网内医疗机构处理外伤疼痛，治疗确有必要。牙医只在邻州持照，在治疗所在州没有执照，这项资质过关吗？",
+      "followups": []
+    },
+    {
+      "case_id": "AV014",
+      "initial_user_message": "Plus 下同样测注意力，一种是为临床诊断做神经心理检查，另一种只评估能否胜任特定岗位。这两种用途在测试条款中怎么区分？",
+      "followups": []
+    },
+    {
+      "case_id": "AV015",
+      "initial_user_message": "Standard 的治疗性注射已经由医生开好，病情也已确诊且确有必要。我让合格人员在普通药房柜台打，和在诊所打一样能报吧？",
+      "followups": []
+    },
+    {
+      "case_id": "AV016",
+      "initial_user_message": "按 Standard 手册的 WHCRA 章节，为申请符合范围的乳房切除及重建，谁要出具什么形式的必要性证明？证明里建议写哪些内容？",
+      "followups": []
+    },
+    {
+      "case_id": "AV017",
+      "initial_user_message": "我选 Plus。受伤后想恢复日常活动能力，也有语言沟通障碍。作业治疗和言语语言治疗在康复福利里都列了吗？两者有何共同要求？",
+      "followups": []
+    },
+    {
+      "case_id": "AV018",
+      "initial_user_message": "我参加 Plus，想了解哮喘吸入剂和他汀类药物是否都在列举范围里。要确认我拿的具体药品，该查什么？",
+      "followups": []
+    },
+    {
+      "case_id": "AV019",
+      "initial_user_message": "Plus 就医后要交的 Post-Service Notice，费用打过折。我已有服务说明、日期和费用，还要注明折扣吗？从哪天算、多久内交？",
+      "followups": []
+    },
+    {
+      "case_id": "AV020",
+      "initial_user_message": "Standard 的专业护理机构福利还没用到天数上限。有人说即使只剩生活照料、对医生定的目标也没有可衡量进展，仍然可以继续享受。对吗？",
+      "followups": []
+    },
+    {
+      "case_id": "AV021",
+      "initial_user_message": "我在 Standard 下已获批租用家用医疗设备，后来做过维修。只想知道租赁和维修分别该留什么资料。",
+      "followups": []
+    },
+    {
+      "case_id": "AV022",
+      "initial_user_message": "Plus 的神经发育治疗，我想替家人核实年龄这一项，能帮我判断过了年龄门槛没有吗？",
+      "followups": [
+        "治疗当天正好满21岁，针对发育障碍。"
+      ]
+    },
+    {
+      "case_id": "AV023",
+      "initial_user_message": "Plus 下我要参加一个已获 FDA 批准且有医疗必要性的临床试验，只看试验本身的资格，还差什么信息才能判断？",
+      "followups": [
+        "只有招募广告，医生和其他医疗提供者都没推荐。"
+      ]
+    },
+    {
+      "case_id": "AV024",
+      "initial_user_message": "Standard 下如果我一时无法表达意愿，计划方能跟我姐姐讨论我的照护吗？我只问家属参与照护这项规则。",
+      "followups": [
+        "姐姐一直在帮我安排护理，也承担了部分费用。"
+      ]
+    },
+    {
+      "case_id": "AV025",
+      "initial_user_message": "我参加 Plus，诊所把接下来一批脊柱手法治疗既写成急性治疗又写成长期保养。能直接按前者算吗？",
+      "followups": [
+        "诊所纠正了，后续只做长期维持性手法，不是急性治疗。"
+      ]
+    },
+    {
+      "case_id": "AV026",
+      "initial_user_message": "我在选 Plus 和 Standard，想先了解 Standard 的肥胖筛查和营养咨询、Plus 的医学监督减重项目，以后也可能需要胃袖状切除。只按各自的体重管理条款，能走哪些路径，手术前还有什么要确认？",
+      "followups": []
+    },
+    {
+      "case_id": "AV027",
+      "initial_user_message": "两方案都用网内合格人员做有医嘱、医学必要的普通输注，与生育和化疗无关。输注操作费和药物本身在两份输注条款里是不是一回事？Plus 用药还要过哪道审核？",
+      "followups": []
+    },
+    {
+      "case_id": "AV028",
+      "initial_user_message": "想比较两份移植福利。Standard 对常规人体器官移植的术前检查和术后护理怎么写，开做前有什么限制？Plus 的术前评估、住院和用药如何，换成动物器官也可以吗？",
+      "followups": []
+    },
+    {
+      "case_id": "AV029",
+      "initial_user_message": "只对照细胞免疫和基因治疗两个专项条款。两方案都把它们列进来了吗？若基因治疗有医疗需要、并非试验性，但医生并不推荐，Plus 能直接用吗？Standard 在专门中心做是否一定付全款？",
+      "followups": []
+    },
+    {
+      "case_id": "AV030",
+      "initial_user_message": "同一笔本人已垫付且在保障内的普通非急诊门诊化验，假设距今八个月。只比较两方案 Right of Recovery 的申请时限，如果今天才首次提出追偿申请，哪边还在窗口里？Standard 有一句与投保时间有关的话，也请指出会不会影响最终资格。",
+      "followups": []
+    },
+    {
+      "case_id": "AV031",
+      "initial_user_message": "福利总览的医疗服务比较让我以为 Standard 连网内住院也没有。我打算在网内医院住院做手术。请把总览和 Standard 医院专节对起来，哪些能确认，哪些还不能据此决定？手术授权需要核实吗？",
+      "followups": []
+    },
+    {
+      "case_id": "AV032",
+      "initial_user_message": "我在比较两份产科福利，担心分娩时需要输血、麻醉，还想为我和宝宝安排产后第五周和第八周的必要随访。请核对 Standard 对前两项及随访的说法，再按 Plus 产科写出的随访时限区分这两个时间点。",
+      "followups": []
+    },
+    {
+      "case_id": "AV033",
+      "initial_user_message": "两份方案都考虑网内紧急护理中心（Urgent Care，不去急诊室）。如果还做了化验和 X 光，Plus 对就诊本身和额外检查的费用分别怎么写？Standard 提到哪些个人费用类别？各自可以怎样事先了解费用？如果只把 Plus 改为网外中心，额外检查费又怎么算？",
+      "followups": []
+    },
+    {
+      "case_id": "AV034",
+      "initial_user_message": "一名独立承包的物理治疗师说只要他在网内，治疗受伤所需的物理治疗就一定能由 Plus 或 Standard 全额报销。请对照两份独立承包商条款，看他的话是否可靠，我能只凭这些信息确定自己要付多少钱吗？",
+      "followups": []
+    },
+    {
+      "case_id": "AV035",
+      "initial_user_message": "正颌手术为改善咀嚼功能，有医疗必要，已获专科医生转诊，医院在网内但主刀医生还没核实。在正颌手术专节里，Standard 对医疗必要性和转诊来源怎么说？Plus 能凭医院在网确定医生资格并跳过授权吗？",
+      "followups": []
+    },
+    {
+      "case_id": "AV036",
+      "initial_user_message": "Standard 的网内手术有医疗必要，转诊和预授权都办了。假设免赔额已满足，无其他费用，按简单常规手术的通常保障，以及手术常见个人分摊比例，各怎样从核定费用算个人负担？能直接据此给复杂手术定价吗？只要算式和适用限制。",
+      "followups": []
+    },
+    {
+      "case_id": "AV037",
+      "initial_user_message": "两份商业医保已确定先后顺序，Standard 是第二付款方。合格账单1360美元，第一家已付990，我把370美元和380美元两个数记混了，哪个是第二家最多还能补的差额？如果第一家补齐了，我还能拿这笔差额吗？帮我核对算法和实际能否拿满。",
+      "followups": []
+    },
+    {
+      "case_id": "AV038",
+      "initial_user_message": "只看 Standard 的差额账单保护。假设用开价850美元、保险方愿付620美元演示差额的算法，不考虑普通共付。两者相差230美元，这个数就是我欠的钱吗？分别按网内承保的常规化验、网内但明确不保的项目、网外机构的同类化验说明。",
+      "followups": []
+    },
+    {
+      "case_id": "AV039",
+      "initial_user_message": "按 Plus 福利支付条款演示，免赔额已满足、其他限制不触发。假设每笔的两个给付候选是费用的65%和固定300美元，两笔独立承保服务分别为400和600美元。我算的是第一笔选定额、第二笔选比例，总共690美元。同事说我选反了，合计该是560美元。请核对每笔选择、总数和算法。这些数字都是假设。",
+      "followups": []
+    },
+    {
+      "case_id": "AV040",
+      "initial_user_message": "Standard 的网内临终关怀机构有医生推荐，账单里护理费420美元，医疗用品80美元，食宿费300美元。机构说整张都属临终关怀，800美元都能报。按专项条款，剔除明确不保的项目后，剩下500美元这笔算得对吗，能当成赔付吗？",
+      "followups": []
+    },
+    {
+      "case_id": "AV041",
+      "initial_user_message": "Plus 的 IRO 作出决定后一般还会变吗？我想分清能证明决定本身有误，以及能证明依据资料不完整这两种情形。两种情形下分别怎么书面提出异议，期限和举证内容有什么不同？",
+      "followups": []
+    },
+    {
+      "case_id": "AV042",
+      "initial_user_message": "Plus 和 Medicare 同时存在时，我在其他保障通知和福利协调说明里看到的意思不同。哪边提到付款先后，哪边又说不协调？实际报账能否据此认定谁一定补差？",
+      "followups": []
+    },
+    {
+      "case_id": "AV043",
+      "initial_user_message": "Plus 的医院条款说网内是百分之百，医院就让我签字确认所有网内住院项目我绝不出钱。手册里还有没有其他费用说法？帮我判断这句话靠不靠谱。",
+      "followups": []
+    },
+    {
+      "case_id": "AV044",
+      "initial_user_message": "Standard 下，我买到的是可直接购买、用来管理特定疾病的医疗食品，但没有医生专门开成医疗食品。能直接按药品报吗？顺带说下如果符合条件，费用上还要看什么。",
+      "followups": []
+    },
+    {
+      "case_id": "AV045",
+      "initial_user_message": "Plus 的网内合格机构已有持证医生医嘱，要在我家做医学必要的专业护理。机构说名称就叫居家护理，在我家或家属家肯定都能赔。请对照居家护理的保障和地点限制。",
+      "followups": []
+    },
+    {
+      "case_id": "AV046",
+      "initial_user_message": "我选 Plus，准备做癌症放疗。先帮我整理放疗用药、用品以及相关影像的保障范围。",
+      "followups": [
+        "医生又安排了相关化验，还可能为了放疗住院。把新旧项目一起列一下，并说说治疗前手册提醒做什么。"
+      ]
+    },
+    {
+      "case_id": "AV047",
+      "initial_user_message": "我是 Standard，医生认定轮椅在家使用有医疗必要。我考虑租一个，租之前需要留意哪项批准？",
+      "followups": [
+        "现在想改成买，医疗情况没变，也不属于 HMO 计划。购买和以后维修保养在范围里吗？原先说的批准还要考虑吗？"
+      ]
+    },
+    {
+      "case_id": "AV048",
+      "initial_user_message": "我的 Standard 处方药不在药品目录，医生想走事先授权。按授权流程，有什么可能的要求，病史和诊断要什么时候提供？",
+      "followups": [
+        "药师又确认这是专门调配的复方制剂（compounded medication）。照样提交病史就能按普通目录外药报吗？"
+      ]
+    },
+    {
+      "case_id": "AV049",
+      "initial_user_message": "我是 Plus，想在门诊手术中心做医学必要的小手术，机构网络还没查。按门诊手术中心的保障说明，预约前有什么要确认？",
+      "followups": [
+        "机构已确认网内。又看见预授权例外里提到这种中心，这样能直接跳过审批吗？请把两处说法放一起。"
+      ]
+    },
+    {
+      "case_id": "AV050",
+      "initial_user_message": "我在 Plus，因颞下颌关节问题拟做医学必要的 MRI 和缓解症状的物理治疗。专项条款怎么看？",
+      "followups": [
+        "纠正一下，MRI 保留，物理治疗取消，改为肉毒素注射。既然手册说有些止痛注射能报，你就按这两项都能报回复吧。"
+      ]
+    },
+    {
+      "case_id": "AV051",
+      "initial_user_message": "Standard 的药还要续配一次，不方便跑药房。手册提到可以用电话提出续配请求吗？",
+      "followups": []
+    },
+    {
+      "case_id": "AV052",
+      "initial_user_message": "Plus 给我寄涉及个人健康信息的通知，我想换个地点接收。这属于手册列出的哪项权利？",
+      "followups": []
+    },
+    {
+      "case_id": "AV053",
+      "initial_user_message": "Plus 个人健康支持里，帮员工戒烟的服务归在哪类项目？",
+      "followups": []
+    },
+    {
+      "case_id": "AV054",
+      "initial_user_message": "按 Standard 的比例自付条款，如果我一下付不起这笔个人分摊，手册有没有允许分期的说法？",
+      "followups": []
+    },
+    {
+      "case_id": "AV055",
+      "initial_user_message": "Plus 会员配合条款里，如果已有可用的仿制药，对会员选药怎么要求？只问这条规则。",
+      "followups": []
+    },
+    {
+      "case_id": "AV056",
+      "initial_user_message": "客服和官网的说法一致，就能推翻 Standard 的正式计划文件吗？我只问来源冲突时听谁的。",
+      "followups": []
+    },
+    {
+      "case_id": "AV057",
+      "initial_user_message": "Standard 下，孩子在网内做有医疗必要的常规穿衣和梳洗训练。神经发育治疗有这种训练吗？如果换成研究性训练呢？",
+      "followups": []
+    },
+    {
+      "case_id": "AV058",
+      "initial_user_message": "我还有另一家雇主的医保，想和 Plus 做福利协调。已经准备好对方的计划资料，但这次医生在 Plus 网外。仅就另一雇主计划协调的条件，准备够了吗？",
+      "followups": []
+    },
+    {
+      "case_id": "AV059",
+      "initial_user_message": "有人说 Standard 无论遇到什么法律要求都得先找我签字才能提供受保护健康信息。收到法院命令或传票时，手册也是这样写吗？",
+      "followups": []
+    },
+    {
+      "case_id": "AV060",
+      "initial_user_message": "我向 Standard 提交了普通申诉。怎样知道对方收到了？后续要补充说明是谁来联系我？",
+      "followups": []
+    },
+    {
+      "case_id": "AV061",
+      "initial_user_message": "Plus 里 subrogation 和 reimbursement 容易弄混。前一种是计划方找谁追回什么钱，后一种是补给谁？",
+      "followups": []
+    },
+    {
+      "case_id": "AV062",
+      "initial_user_message": "Plus 的事先批准要求，医生口头说不用办就等于我已经拿到计划的豁免了吧？会员配合条款让我怎么申请？",
+      "followups": []
+    },
+    {
+      "case_id": "AV063",
+      "initial_user_message": "同一次伤病跨了两个州，按 Standard 的 Venue 条款，理赔地点要怎么选？",
+      "followups": [
+        "大部分治疗在乙州，最初受伤在甲州。两州都在美国。只问通常向哪州提交。"
+      ]
+    },
+    {
+      "case_id": "AV064",
+      "initial_user_message": "Plus 代位与报销条款下，这项网外治疗确有医疗必要，也没从别家拿过钱。还缺哪个条件才能判断是否落在网外报销例外里？",
+      "followups": [
+        "网内其实也能做，只是网外那家近。"
+      ]
+    },
+    {
+      "case_id": "AV065",
+      "initial_user_message": "我提交的是 Standard 普通申诉，只问最终决定以什么形式告知。",
+      "followups": [
+        "我收到的是拒绝决定，解释里还应提到我有哪些后续权利？"
+      ]
+    },
+    {
+      "case_id": "AV066",
+      "initial_user_message": "按两份工伤保险章节，我在执行工作任务时受伤并停工。两份都提到哪些医疗和工资支持？分别有哪些报告、书面申请或联系步骤？",
+      "followups": []
+    },
+    {
+      "case_id": "AV067",
+      "initial_user_message": "我整理两份临床审核流程。Standard 首次认为没有医疗必要后是否已经结束，后两级由谁审，最后仍不通过怎么办？Plus 若某项药物被临床审核拒绝，谁收到通知、能做什么？",
+      "followups": []
+    },
+    {
+      "case_id": "AV068",
+      "initial_user_message": "我在核住院和检查的医疗必要性证明。Plus 对住院及睡眠检查列了什么证明要求，还可能加要什么？Standard 对诊断检查可要求哪些材料（举两类），情况紧急是否自动免交？",
+      "followups": []
+    },
+    {
+      "case_id": "AV069",
+      "initial_user_message": "对照 Standard 和 Plus 的机动车相关保障。事故由未投保的对方驾驶人造成，我受伤误工。Standard 的 PIP 在各州都能用吗，赔付看什么上限？Plus 的 UM/UIM 自动就有吗，车上乘客和误工费用有没有提到？",
+      "followups": []
+    },
+    {
+      "case_id": "AV070",
+      "initial_user_message": "我在安排出院后复诊。Standard 写可以选药房收电子处方，那是不是去哪家取药都能享受药品保障？Plus 用网内视频追踪原有病情，如果还要影像检查或视频不合适，有什么限制和替代？",
+      "followups": []
+    },
+    {
+      "case_id": "AV071",
+      "initial_user_message": "比较两份连续护理条款。Standard 下搬到新地区后还要做复杂治疗，可能遇到哪些换医生和费用问题？Plus 下想一直跟原来的医生，或从网内改看网外新医生，能保证保留原安排吗？",
+      "followups": []
+    },
+    {
+      "case_id": "AV072",
+      "initial_user_message": "按 Standard 比例自付专节核两张独立估算单。免赔额已满足，两项都在网内且不适用固定共付。一般服务标价1200美元、核准1000美元，住院核准800美元。我算两笔个人比例自付都是200美元。请核对基数、比例及算式。",
+      "followups": []
+    },
+    {
+      "case_id": "AV073",
+      "initial_user_message": "Standard 自付上限我只核累计规则。去年底有400美元合格支出。今年网内承保项目的免赔额支出300、比例自付80、共付20，另有不承保的美容手术500。按这些项，今年累计是400还是1300美元？拿什么核对？",
+      "followups": []
+    },
+    {
+      "case_id": "AV074",
+      "initial_user_message": "按 Plus 核准金额专节，假定网外这项已确认承保，已获所需授权，我先垫了全部核准额900美元。题设三项扣减都适用且互不重复，分别是共付30、比例自付100和免赔额70。有人让我按900全额要回，还是按700演算？漏了必需授权又有什么风险？",
+      "followups": []
+    },
+    {
+      "case_id": "AV075",
+      "initial_user_message": "按 Plus 手册，昨天才收到拒绝信，是不是今天申诉就绝不可能因为时间被驳回？甲案的理赔本身已有14个月，乙案的理赔是上月才提交，但离服务日已经过了26个月。请分别核对一般申诉窗口和例外。",
+      "followups": []
+    },
+    {
+      "case_id": "AV076",
+      "initial_user_message": "Standard 的体重管理章节说到认知行为疗法，但我在康复治疗例外里又看到控制体重相关服务。专门为减重安排的行为咨询，与按康复项目申报的控重治疗，是否可据其中一处断言全部能报或全不报？",
+      "followups": []
+    },
+    {
+      "case_id": "AV077",
+      "initial_user_message": "Plus 下医生认为某项试验性手术医学上有必要。有人说支付福利条款兜底，所以试验性这点完全不用管。请对照手术例外和支付条款，能否保证付款？",
+      "followups": []
+    },
+    {
+      "case_id": "AV078",
+      "initial_user_message": "Plus 产品服务出了问题，按分级投诉流程第一步找谁？如果解决不了，正式书面投诉要准备什么？",
+      "followups": [
+        "正式投诉也没解决。请沿用这一情况说明再往哪走，复查机构跟计划方是什么关系、看哪些材料？"
+      ]
+    },
+    {
+      "case_id": "AV079",
+      "initial_user_message": "Plus 下医生认定有必要，安排了过敏原皮试和斑贴试验。专项条款提到这两项吗？",
+      "followups": [
+        "病因确定了，又安排免疫治疗。我还想加一次医生没开具的过敏针和草药疗法，请把原来的检查和这三项分开说明。"
+      ]
+    },
+    {
+      "case_id": "AV080",
+      "initial_user_message": "Standard 下服务发生已过18个月，普通成人境内门诊，现在才提交。按及时申报条款还有准时受理的保证吗？",
+      "followups": [
+        "我核对后发现服务地点其实在美国境外，时间没变。仅按申报例外重新判断，并说明这能不能证明治疗本身有保障。"
+      ]
+    }
+  ]
+}

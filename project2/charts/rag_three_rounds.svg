@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430">
+<rect width="900" height="430" fill="white"/><text x="40" y="42" font-family="Arial,Microsoft YaHei" font-size="24" font-weight="700">Project2 三轮平均对照</text>
+<text x="40" y="78" font-family="Arial,Microsoft YaHei" font-size="15" fill="#555">80 道业务题，95 个对话轮次，rag_final 优化版</text>
+<line x1="80" y1="350" x2="820" y2="350" stroke="#222"/><line x1="80" y1="110" x2="80" y2="350" stroke="#222"/>
+<rect x="180" y="166" width="150" height="184" fill="#9aa6b2"/><rect x="450" y="136" width="150" height="214" fill="#006b67"/>
+<text x="195" y="375" font-family="Arial,Microsoft YaHei" font-size="17">全量上下文</text><text x="477" y="375" font-family="Arial,Microsoft YaHei" font-size="17">优化 RAG</text>
+<text x="218" y="155" font-family="Arial" font-size="24" font-weight="700">76.67%</text><text x="488" y="125" font-family="Arial" font-size="24" font-weight="700" fill="#006b67">89.17%</text>
+<text x="180" y="405" font-family="Arial,Microsoft YaHei" font-size="14" fill="#555">完整正确率</text><text x="450" y="405" font-family="Arial,Microsoft YaHei" font-size="14" fill="#555">相对提升 16.3%</text>
+<text x="650" y="160" font-family="Arial,Microsoft YaHei" font-size="16">成本降低 90.6%</text><text x="650" y="188" font-family="Arial,Microsoft YaHei" font-size="16">平均 20.01 元 → 1.88 元</text>
+</svg>

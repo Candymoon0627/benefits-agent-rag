@@ -1,0 +1,16 @@
+{
+  "strategy": "combined_v2",
+  "k": 6,
+  "page_cap": 3,
+  "index_id": "markdown-sections-v1-95e9bd80adabe55d",
+  "dataset_sha256": "3cd85fb4bdcafd53d481f5057f685e800bf873bbccb0784bb92e1a404fff1aae",
+  "chunks_sha256": "5813ac68d8db590853dce60486867f2b1fbd92be8e928e67daf20a10c7902d06",
+  "labels_json_sha256": "682b7e9622790cf4487aeaabefe41467e3c62b96893d2f7ba886daeaea0eef44",
+  "dictionaries_sha256": "7787f3abc62b46a88c4132432c0370d8500c6df4997829f2483ebbe5210091fb",
+  "vectors_sha256": "e23353ca382a511dee2926bc080596d65d2c568207e10e5d9bc61090b65f8948",
+  "query_tokens_sha256": "e11ec4197fc4587cac3cedf32818888c24254ef9c7e79131583becc4fdfff45c",
+  "rows_sha256": {
+    "given_plan": "189cfcc28aaf40a1ea09d43648ff5f989abce31070f89dacf7b8577f286328d0",
+    "global": "a1a598d6c57a4dc75a6da6e741f11564ac229b58bce9e0455923b0d880049dcf"
+  }
+}

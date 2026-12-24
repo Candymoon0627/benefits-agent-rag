@@ -1,0 +1,13 @@
+# Public archive exclusions
+.env
+config*.json
+output/
+data/raw/
+data/converted/
+data/translated/
+data/index/
+data/encoder/
+*.sqlite*
+.phoenix/
+__pycache__/
+web/node_modules/

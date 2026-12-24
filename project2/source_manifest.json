@@ -1,0 +1,83 @@
+{
+  "documents": [
+    {
+      "id": "summary",
+      "file": "data\\raw\\Benefit_Options.pdf",
+      "plan_id": "shared",
+      "pages": 4,
+      "sha256": "a242b97281efc72e1b691a3a3eb545d21e1566d3837381693d1ea0dbb26370b7",
+      "url": "https://raw.githubusercontent.com/Azure-Samples/azure-search-openai-demo/6ea003962ea1bd3569eaf0c7d78bc5a111da9219/data/Benefit_Options.pdf",
+      "synthetic": true,
+      "commit": "6ea003962ea1bd3569eaf0c7d78bc5a111da9219",
+      "usage_notice": "Microsoft sample; AI-generated; retain original copyright/disclaimer; not a real employee policy"
+    },
+    {
+      "id": "plus",
+      "file": "data\\raw\\Northwind_Health_Plus_Benefits_Details.pdf",
+      "plan_id": "plus",
+      "pages": 109,
+      "sha256": "f29d04595249aebf4f70fb2408480a4af878f70fd6590082caeffdcca3bab037",
+      "url": "https://raw.githubusercontent.com/Azure-Samples/azure-search-openai-demo/6ea003962ea1bd3569eaf0c7d78bc5a111da9219/data/Northwind_Health_Plus_Benefits_Details.pdf",
+      "synthetic": true,
+      "commit": "6ea003962ea1bd3569eaf0c7d78bc5a111da9219",
+      "usage_notice": "Microsoft sample; AI-generated; retain original copyright/disclaimer; not a real employee policy"
+    },
+    {
+      "id": "standard",
+      "file": "data\\raw\\Northwind_Standard_Benefits_Details.pdf",
+      "plan_id": "standard",
+      "pages": 104,
+      "sha256": "5f7a9973a03a409f6b9298844e5d034ac38a496a4a854ee7d051c8b279d35eb1",
+      "url": "https://raw.githubusercontent.com/Azure-Samples/azure-search-openai-demo/6ea003962ea1bd3569eaf0c7d78bc5a111da9219/data/Northwind_Standard_Benefits_Details.pdf",
+      "synthetic": true,
+      "commit": "6ea003962ea1bd3569eaf0c7d78bc5a111da9219",
+      "usage_notice": "Microsoft sample; AI-generated; retain original copyright/disclaimer; not a real employee policy"
+    },
+    {
+      "id": "perks",
+      "file": "data\\raw\\PerksPlus.pdf",
+      "plan_id": "perks",
+      "pages": 4,
+      "sha256": "8e57a83fd6095e901d8adfef592090a5c6dbd14986f1d53c046f02374933590a",
+      "url": "https://raw.githubusercontent.com/Azure-Samples/azure-search-openai-demo/6ea003962ea1bd3569eaf0c7d78bc5a111da9219/data/PerksPlus.pdf",
+      "synthetic": true,
+      "commit": "6ea003962ea1bd3569eaf0c7d78bc5a111da9219",
+      "usage_notice": "Microsoft sample; AI-generated; retain original copyright/disclaimer; not a real employee policy"
+    },
+    {
+      "id": "handbook",
+      "file": "data\\raw\\employee_handbook.pdf",
+      "plan_id": "shared",
+      "pages": 11,
+      "sha256": "e0fc3f863335820f7eb08f11db21bacd52f93e09910fb67bc346556c6faf869d",
+      "url": "https://raw.githubusercontent.com/Azure-Samples/azure-search-openai-demo/6ea003962ea1bd3569eaf0c7d78bc5a111da9219/data/employee_handbook.pdf",
+      "synthetic": true,
+      "commit": "6ea003962ea1bd3569eaf0c7d78bc5a111da9219",
+      "usage_notice": "Microsoft sample; AI-generated; retain original copyright/disclaimer; not a real employee policy"
+    },
+    {
+      "id": "roles",
+      "file": "data\\raw\\role_library.pdf",
+      "plan_id": "shared",
+      "pages": 31,
+      "sha256": "f9a5fc1e3ac85ca34c32f2533231ebd16eccee5e44e1987048058217fc1c3f62",
+      "url": "https://raw.githubusercontent.com/Azure-Samples/azure-search-openai-demo/6ea003962ea1bd3569eaf0c7d78bc5a111da9219/data/role_library.pdf",
+      "synthetic": true,
+      "commit": "6ea003962ea1bd3569eaf0c7d78bc5a111da9219",
+      "usage_notice": "Microsoft sample; AI-generated; retain original copyright/disclaimer; not a real employee policy"
+    },
+    {
+      "id": "company",
+      "file": "data\\raw\\Zava_Company_Overview.md",
+      "plan_id": "shared",
+      "pages": null,
+      "sha256": "44f01bf906f2179238c36f31c9d4e4112bf3c799d4bfb814221464a741d4c336",
+      "url": "https://raw.githubusercontent.com/Azure-Samples/azure-search-openai-demo/6ea003962ea1bd3569eaf0c7d78bc5a111da9219/data/Zava_Company_Overview.md",
+      "synthetic": true,
+      "commit": "6ea003962ea1bd3569eaf0c7d78bc5a111da9219",
+      "usage_notice": "Microsoft sample; AI-generated; retain original copyright/disclaimer; not a real employee policy"
+    }
+  ],
+  "files": 7,
+  "pdf_pages": 263
+}

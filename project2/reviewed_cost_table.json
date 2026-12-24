@@ -1,0 +1,13 @@
+{
+  "segment_id": "summary:p4",
+  "source_sha256": "a242b97281efc72e1b691a3a3eb545d21e1566d3837381693d1ea0dbb26370b7",
+  "image": "Im0.png",
+  "pixel_sha256": "fb061bbd68410ba6e2f476c642a3acbb77d8e65b8367a34c6edc6052d1e332a5",
+  "method": "Visual transcription of PDF image",
+  "columns": ["Northwind Standard", "Northwind Health Plus"],
+  "rows": [
+    ["Employee Only", "仅员工本人", "$45.00", "$55.00"],
+    ["Employee +1", "员工及一人", "$65.00", "$71.00"],
+    ["Employee +2 or more", "员工及两人以上", "$78.00", "$89.00"]
+  ]
+}
